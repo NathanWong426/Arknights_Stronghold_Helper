@@ -18,7 +18,7 @@ export const PRESET_LINEUPS: SavedLineup[] = [
         mapId: 'm01',
         boardMembers: [
           { operatorName: '拜松', isElite: false, isStackingCore: false, isDamageCore: false, equipment: [], pos: { col: 3, row: 1 } },
-          { operatorName: '矩', isElite: false, isStackingCore: true, isDamageCore: false, equipment: [], pos: { col: 3, row: 2 } },
+          { operatorName: '诗怀雅', isElite: false, isStackingCore: true, isDamageCore: false, equipment: [], pos: { col: 3, row: 2 } },
           { operatorName: '风絮', isElite: true, isStackingCore: true, isDamageCore: false, equipment: [], pos: { col: 4, row: 1 } },
           { operatorName: '余', isElite: true, isStackingCore: false, isDamageCore: false, equipment: [], pos: { col: 2, row: 1 } },
           { operatorName: '空弦', isElite: false, isStackingCore: false, isDamageCore: true, equipment: [], pos: { col: 2, row: 0 } },

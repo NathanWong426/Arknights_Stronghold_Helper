@@ -17418,6 +17418,166 @@
       ]
     },
     {
+      "charId": "char_4152_morphs",
+      "name": "莫菲丝",
+      "appellation": "Morpheus",
+      "rarity": 6,
+      "profession": "CASTER",
+      "professionZh": "术师",
+      "subProfessionId": "soulcaster",
+      "position": "RANGED",
+      "tagList": [
+        "召唤",
+        "群攻"
+      ],
+      "nationId": "victoria",
+      "groupId": "",
+      "teamId": "",
+      "isObtainable": true,
+      "rangeId": "3-1",
+      "rangeGrids": [
+        {
+          "row": 1,
+          "col": 0
+        },
+        {
+          "row": 1,
+          "col": 1
+        },
+        {
+          "row": 1,
+          "col": 2
+        },
+        {
+          "row": 0,
+          "col": 0
+        },
+        {
+          "row": 0,
+          "col": 1
+        },
+        {
+          "row": 0,
+          "col": 2
+        },
+        {
+          "row": 0,
+          "col": 3
+        },
+        {
+          "row": -1,
+          "col": 0
+        },
+        {
+          "row": -1,
+          "col": 1
+        },
+        {
+          "row": -1,
+          "col": 2
+        }
+      ],
+      "baseStats": {
+        "maxHp": 1732,
+        "atk": 675,
+        "def": 138,
+        "magicResistance": 20.0,
+        "cost": 21,
+        "blockCnt": 1,
+        "attackSpeed": 100.0,
+        "baseAttackTime": 1.6,
+        "respawnTime": 70
+      },
+      "phaseStats": [
+        {
+          "phase": 0,
+          "minLevel": 1,
+          "maxLevel": 50,
+          "minStats": {
+            "maxHp": 720,
+            "atk": 330,
+            "def": 56,
+            "magicResistance": 10.0,
+            "cost": 19,
+            "blockCnt": 1,
+            "attackSpeed": 100.0,
+            "baseAttackTime": 1.6,
+            "respawnTime": 70
+          },
+          "maxStats": {
+            "maxHp": 1000,
+            "atk": 453,
+            "def": 84,
+            "magicResistance": 10.0,
+            "cost": 19,
+            "blockCnt": 1,
+            "attackSpeed": 100.0,
+            "baseAttackTime": 1.6,
+            "respawnTime": 70
+          }
+        },
+        {
+          "phase": 1,
+          "minLevel": 1,
+          "maxLevel": 80,
+          "minStats": {
+            "maxHp": 1000,
+            "atk": 453,
+            "def": 84,
+            "magicResistance": 15.0,
+            "cost": 21,
+            "blockCnt": 1,
+            "attackSpeed": 100.0,
+            "baseAttackTime": 1.6,
+            "respawnTime": 70
+          },
+          "maxStats": {
+            "maxHp": 1299,
+            "atk": 567,
+            "def": 114,
+            "magicResistance": 15.0,
+            "cost": 21,
+            "blockCnt": 1,
+            "attackSpeed": 100.0,
+            "baseAttackTime": 1.6,
+            "respawnTime": 70
+          }
+        },
+        {
+          "phase": 2,
+          "minLevel": 1,
+          "maxLevel": 90,
+          "minStats": {
+            "maxHp": 1299,
+            "atk": 567,
+            "def": 114,
+            "magicResistance": 20.0,
+            "cost": 21,
+            "blockCnt": 1,
+            "attackSpeed": 100.0,
+            "baseAttackTime": 1.6,
+            "respawnTime": 70
+          },
+          "maxStats": {
+            "maxHp": 1732,
+            "atk": 675,
+            "def": 138,
+            "magicResistance": 20.0,
+            "cost": 21,
+            "blockCnt": 1,
+            "attackSpeed": 100.0,
+            "baseAttackTime": 1.6,
+            "respawnTime": 70
+          }
+        }
+      ],
+      "skills": [
+        "skchr_morphs_1",
+        "skchr_morphs_2",
+        "skchr_morphs_3"
+      ]
+    },
+    {
       "charId": "char_4117_ray",
       "name": "莱伊",
       "appellation": "Ray",
@@ -25661,6 +25821,173 @@
       "skills": [
         "skchr_cathy_1",
         "skchr_cathy_2"
+      ]
+    },
+    {
+      "charId": "char_4241_renatu",
+      "name": "初旬",
+      "appellation": "Renature",
+      "rarity": 5,
+      "profession": "MEDIC",
+      "professionZh": "医疗",
+      "subProfessionId": "incantationmedic",
+      "position": "RANGED",
+      "tagList": [
+        "治疗",
+        "输出"
+      ],
+      "nationId": "victoria",
+      "groupId": "",
+      "teamId": "",
+      "isObtainable": true,
+      "rangeId": "3-3",
+      "rangeGrids": [
+        {
+          "row": 1,
+          "col": 0
+        },
+        {
+          "row": 1,
+          "col": 1
+        },
+        {
+          "row": 1,
+          "col": 2
+        },
+        {
+          "row": 1,
+          "col": 3
+        },
+        {
+          "row": 0,
+          "col": 0
+        },
+        {
+          "row": 0,
+          "col": 1
+        },
+        {
+          "row": 0,
+          "col": 2
+        },
+        {
+          "row": 0,
+          "col": 3
+        },
+        {
+          "row": -1,
+          "col": 0
+        },
+        {
+          "row": -1,
+          "col": 1
+        },
+        {
+          "row": -1,
+          "col": 2
+        },
+        {
+          "row": -1,
+          "col": 3
+        }
+      ],
+      "baseStats": {
+        "maxHp": 1400,
+        "atk": 550,
+        "def": 100,
+        "magicResistance": 20.0,
+        "cost": 19,
+        "blockCnt": 1,
+        "attackSpeed": 100.0,
+        "baseAttackTime": 1.6,
+        "respawnTime": 80
+      },
+      "phaseStats": [
+        {
+          "phase": 0,
+          "minLevel": 1,
+          "maxLevel": 50,
+          "minStats": {
+            "maxHp": 768,
+            "atk": 192,
+            "def": 44,
+            "magicResistance": 10.0,
+            "cost": 17,
+            "blockCnt": 1,
+            "attackSpeed": 100.0,
+            "baseAttackTime": 1.6,
+            "respawnTime": 80
+          },
+          "maxStats": {
+            "maxHp": 1011,
+            "atk": 316,
+            "def": 64,
+            "magicResistance": 10.0,
+            "cost": 17,
+            "blockCnt": 1,
+            "attackSpeed": 100.0,
+            "baseAttackTime": 1.6,
+            "respawnTime": 80
+          }
+        },
+        {
+          "phase": 1,
+          "minLevel": 1,
+          "maxLevel": 70,
+          "minStats": {
+            "maxHp": 1011,
+            "atk": 316,
+            "def": 64,
+            "magicResistance": 15.0,
+            "cost": 19,
+            "blockCnt": 1,
+            "attackSpeed": 100.0,
+            "baseAttackTime": 1.6,
+            "respawnTime": 80
+          },
+          "maxStats": {
+            "maxHp": 1204,
+            "atk": 440,
+            "def": 80,
+            "magicResistance": 15.0,
+            "cost": 19,
+            "blockCnt": 1,
+            "attackSpeed": 100.0,
+            "baseAttackTime": 1.6,
+            "respawnTime": 80
+          }
+        },
+        {
+          "phase": 2,
+          "minLevel": 1,
+          "maxLevel": 80,
+          "minStats": {
+            "maxHp": 1204,
+            "atk": 440,
+            "def": 80,
+            "magicResistance": 20.0,
+            "cost": 19,
+            "blockCnt": 1,
+            "attackSpeed": 100.0,
+            "baseAttackTime": 1.6,
+            "respawnTime": 80
+          },
+          "maxStats": {
+            "maxHp": 1400,
+            "atk": 550,
+            "def": 100,
+            "magicResistance": 20.0,
+            "cost": 19,
+            "blockCnt": 1,
+            "attackSpeed": 100.0,
+            "baseAttackTime": 1.6,
+            "respawnTime": 80
+          }
+        }
+      ],
+      "skills": [
+        "skchr_renatu_1",
+        "skchr_renatu_2"
       ]
     },
     {
@@ -44516,6 +44843,161 @@
       "skills": [
         "skchr_kirara_1",
         "skchr_kirara_2"
+      ]
+    },
+    {
+      "charId": "char_4240_roland",
+      "name": "罗兰",
+      "appellation": "Roland",
+      "rarity": 5,
+      "profession": "SNIPER",
+      "professionZh": "狙击",
+      "subProfessionId": "mechanizedrifleman",
+      "position": "RANGED",
+      "tagList": [
+        "输出",
+        "召唤"
+      ],
+      "nationId": "victoria",
+      "groupId": "",
+      "teamId": "",
+      "isObtainable": true,
+      "rangeId": "3-6",
+      "rangeGrids": [
+        {
+          "row": 1,
+          "col": 0
+        },
+        {
+          "row": 1,
+          "col": 1
+        },
+        {
+          "row": 1,
+          "col": 2
+        },
+        {
+          "row": 0,
+          "col": 0
+        },
+        {
+          "row": 0,
+          "col": 1
+        },
+        {
+          "row": 0,
+          "col": 2
+        },
+        {
+          "row": -1,
+          "col": 0
+        },
+        {
+          "row": -1,
+          "col": 1
+        },
+        {
+          "row": -1,
+          "col": 2
+        }
+      ],
+      "baseStats": {
+        "maxHp": 1523,
+        "atk": 829,
+        "def": 115,
+        "magicResistance": 0.0,
+        "cost": 10,
+        "blockCnt": 1,
+        "attackSpeed": 100.0,
+        "baseAttackTime": 1.3,
+        "respawnTime": 70
+      },
+      "phaseStats": [
+        {
+          "phase": 0,
+          "minLevel": 1,
+          "maxLevel": 50,
+          "minStats": {
+            "maxHp": 647,
+            "atk": 281,
+            "def": 40,
+            "magicResistance": 0.0,
+            "cost": 8,
+            "blockCnt": 1,
+            "attackSpeed": 100.0,
+            "baseAttackTime": 1.3,
+            "respawnTime": 70
+          },
+          "maxStats": {
+            "maxHp": 925,
+            "atk": 469,
+            "def": 67,
+            "magicResistance": 0.0,
+            "cost": 8,
+            "blockCnt": 1,
+            "attackSpeed": 100.0,
+            "baseAttackTime": 1.3,
+            "respawnTime": 70
+          }
+        },
+        {
+          "phase": 1,
+          "minLevel": 1,
+          "maxLevel": 70,
+          "minStats": {
+            "maxHp": 925,
+            "atk": 469,
+            "def": 67,
+            "magicResistance": 0.0,
+            "cost": 10,
+            "blockCnt": 1,
+            "attackSpeed": 100.0,
+            "baseAttackTime": 1.3,
+            "respawnTime": 70
+          },
+          "maxStats": {
+            "maxHp": 1218,
+            "atk": 671,
+            "def": 97,
+            "magicResistance": 0.0,
+            "cost": 10,
+            "blockCnt": 1,
+            "attackSpeed": 100.0,
+            "baseAttackTime": 1.3,
+            "respawnTime": 70
+          }
+        },
+        {
+          "phase": 2,
+          "minLevel": 1,
+          "maxLevel": 80,
+          "minStats": {
+            "maxHp": 1218,
+            "atk": 671,
+            "def": 97,
+            "magicResistance": 0.0,
+            "cost": 10,
+            "blockCnt": 1,
+            "attackSpeed": 100.0,
+            "baseAttackTime": 1.3,
+            "respawnTime": 70
+          },
+          "maxStats": {
+            "maxHp": 1523,
+            "atk": 829,
+            "def": 115,
+            "magicResistance": 0.0,
+            "cost": 10,
+            "blockCnt": 1,
+            "attackSpeed": 100.0,
+            "baseAttackTime": 1.3,
+            "respawnTime": 70
+          }
+        }
+      ],
+      "skills": [
+        "skchr_roland_1",
+        "skchr_roland_2"
       ]
     },
     {

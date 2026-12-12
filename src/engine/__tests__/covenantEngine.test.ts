@@ -27,7 +27,7 @@ function getCov(results: ReturnType<typeof calculateCovenantStates>, name: strin
 
 describe('covenantEngine V3_1 规则校验', () => {
   it('核心盟约 3/6 激活，且“调和”为 2->3 和 5->6 但不为 0 人盟约加 1', () => {
-    const board = mkBoard(['拜松', '矩', '折光', '车尔尼', '黑键', '卡涅利安', '艾雅法拉', '魔王']);
+    const board = mkBoard(['拜松', '诗怀雅', '折光', '车尔尼', '黑键', '卡涅利安', '艾雅法拉', '魔王']);
     const res = calculateCovenantStates(board, [], GAME_DATA);
 
     // 炎: 2 + 调和(+1) = 3 -> 1阶激活
@@ -53,7 +53,7 @@ describe('covenantEngine V3_1 规则校验', () => {
   });
 
   it('当“调和”被本局禁用时，不提供核心 +1 加成', () => {
-    const board = mkBoard(['拜松', '矩', '魔王']);
+    const board = mkBoard(['拜松', '诗怀雅', '魔王']);
     const res = calculateCovenantStates(board, [], GAME_DATA, ['调和']);
     expect(getCov(res, '调和').status).toBe('banned');
     expect(getCov(res, '炎').harmonyBonus).toBe(0);
@@ -72,7 +72,7 @@ describe('covenantEngine V3_1 规则校验', () => {
   });
 
   it('“绝技”统计全队精锐干员数量（含 2 精锐 / 5 精锐）', () => {
-    const board = mkBoard(['拜松', '矩', '风絮', '折光', '黑键'], {
+    const board = mkBoard(['拜松', '诗怀雅', '风絮', '折光', '黑键'], {
       拜松: { isElite: true },
       风絮: { isElite: true },
     });
@@ -81,9 +81,9 @@ describe('covenantEngine V3_1 规则校验', () => {
     expect(getCov(res2, '绝技').status).toBe('active');
     expect(getCov(res2, '绝技').activeTierIndex).toBe(0);
 
-    const board5 = mkBoard(['拜松', '矩', '风絮', '折光', '黑键'], {
+    const board5 = mkBoard(['拜松', '诗怀雅', '风絮', '折光', '黑键'], {
       拜松: { isElite: true },
-      矩: { isElite: true },
+      诗怀雅: { isElite: true },
       风絮: { isElite: true },
       折光: { isElite: true },
       黑键: { isElite: true },
@@ -110,7 +110,7 @@ describe('covenantEngine V3_1 规则校验', () => {
   });
 
   it('“变形同构体 + 转职装备”正确赋予对应盟约，“暴躁铁皮”支持 4 槽装备', () => {
-    const board = mkBoard(['拜松', '矩', '“暴躁铁皮”'], {
+    const board = mkBoard(['拜松', '诗怀雅', '“暴躁铁皮”'], {
       '“暴躁铁皮”': {
         equipment: ['变形同构体', '炎国短刀', '精准狙击镜', '维式重锤'],
       },
@@ -123,7 +123,7 @@ describe('covenantEngine V3_1 规则校验', () => {
   });
 
   it('补位推荐正确提示可新激活的盟约与破独行警告', () => {
-    const board = mkBoard(['拜松', '矩', '地灵']);
+    const board = mkBoard(['拜松', '诗怀雅', '地灵']);
     const recs = evaluateOperatorRecommendations(board, [], GAME_DATA);
     // 风絮为【炎】，加入后使炎达到3人激活
     expect(recs.get('风絮')?.newlyActivated).toContain('炎');

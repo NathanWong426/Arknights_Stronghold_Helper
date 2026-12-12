@@ -14,7 +14,7 @@
       "affectedByResist": true,
       "affectedByExpeller": true,
       "immunityField": "stun",
-      "immuneEnemyCount": 32,
+      "immuneEnemyCount": 31,
       "immuneBossCount": 14,
       "synergyCovenants": [
         {
@@ -81,7 +81,7 @@
       "affectedByResist": true,
       "affectedByExpeller": true,
       "immunityField": "frozen",
-      "immuneEnemyCount": 36,
+      "immuneEnemyCount": 35,
       "immuneBossCount": 14,
       "synergyCovenants": [
         {
@@ -208,7 +208,7 @@
       "affectedByResist": true,
       "affectedByExpeller": true,
       "immunityField": "feared",
-      "immuneEnemyCount": 26,
+      "immuneEnemyCount": 24,
       "immuneBossCount": 16,
       "synergyCovenants": [
         {
@@ -354,7 +354,7 @@
       "affectedByResist": true,
       "affectedByExpeller": true,
       "immunityField": "sleep",
-      "immuneEnemyCount": 32,
+      "immuneEnemyCount": 31,
       "immuneBossCount": 15,
       "synergyCovenants": [
         {
@@ -433,7 +433,7 @@
       "affectedByResist": true,
       "affectedByExpeller": true,
       "immunityField": "levitate",
-      "immuneEnemyCount": 28,
+      "immuneEnemyCount": 27,
       "immuneBossCount": 14,
       "synergyCovenants": [
         {
@@ -740,7 +740,7 @@
       "affectedByResist": false,
       "affectedByExpeller": false,
       "immunityField": "silence",
-      "immuneEnemyCount": 80,
+      "immuneEnemyCount": 79,
       "immuneBossCount": 9,
       "synergyCovenants": [
         {

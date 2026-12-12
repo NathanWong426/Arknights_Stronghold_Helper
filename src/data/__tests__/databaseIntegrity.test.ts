@@ -63,10 +63,10 @@ describe('PRTS 结构化 JSON 数据库完整性校验', () => {
     }
   });
 
-  it('operators.json 严格仅包含本期《卫戍协议·规程》143 名干员且无往期自选协防', () => {
-    expect(GAME_DATA.operators.length).toBe(143);
+  it('operators.json 严格仅包含本期《卫戍协议·规程》144 名干员且无往期自选协防', () => {
+    expect(GAME_DATA.operators.length).toBe(144);
     expect(GAME_DATA.operators.length).toBe(DB_METADATA.counts.operators);
-    expect(DB_METADATA.counts.regularOperators).toBe(143);
+    expect(DB_METADATA.counts.regularOperators).toBe(144);
     expect(DB_METADATA.counts.selfSelectedOperators).toBe(0);
 
     for (const op of GAME_DATA.operators) {

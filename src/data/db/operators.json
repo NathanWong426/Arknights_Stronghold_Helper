@@ -91,13 +91,13 @@
       "normalTraits": [
         {
           "traitType": "持续叠加",
-          "traitDescription": "<战斗中>每次开启技能时使已激活的【萨尔贡】层数+1（每回合至多叠加2层）"
+          "traitDescription": "<战斗中>每次开启技能时使已激活的【萨尔贡】层数+3（每回合至多叠加3层）"
         }
       ],
       "eliteTraits": [
         {
           "traitType": "持续叠加",
-          "traitDescription": "<战斗中>每次开启技能时使已激活的【萨尔贡】层数+2（每回合至多叠加4层）"
+          "traitDescription": "<战斗中>每次开启技能时使已激活的【萨尔贡】层数+6（每回合至多叠加6层）"
         }
       ],
       "baseStats": {
@@ -149,7 +149,9 @@
       "coreCovenants": [
         "阿戈尔"
       ],
-      "additionalCovenants": [],
+      "additionalCovenants": [
+        "不屈"
+      ],
       "selfSelected": false,
       "strategyOnly": false,
       "obtain": "",
@@ -291,13 +293,13 @@
       "normalTraits": [
         {
           "traitType": "持续叠加",
-          "traitDescription": "<休整期结束时>使已激活的【维多利亚】层数+1"
+          "traitDescription": "<休整期结束时>使已激活的【维多利亚】层数+3"
         }
       ],
       "eliteTraits": [
         {
           "traitType": "持续叠加",
-          "traitDescription": "<休整期结束时>使已激活的【维多利亚】层数+2"
+          "traitDescription": "<休整期结束时>使已激活的【维多利亚】层数+6"
         }
       ],
       "baseStats": {
@@ -358,14 +360,14 @@
       "equipmentSlotCount": 2,
       "normalTraits": [
         {
-          "traitType": "作战能力",
-          "traitDescription": "<战斗中>对每名敌人首次造成伤害时使目标陷入2秒寒冷"
+          "traitType": "单次叠加",
+          "traitDescription": "<获得时>【谢拉格】层数+{showtag_value_1}（每次触发后升级，至多叠加8层）"
         }
       ],
       "eliteTraits": [
         {
-          "traitType": "作战能力",
-          "traitDescription": "<战斗中>对每名敌人首次造成伤害时使目标陷入4秒寒冷"
+          "traitType": "单次叠加",
+          "traitDescription": "<获得时>【谢拉格】层数+{showtag_value_1}（每次触发后升级，至多叠加8层）"
         }
       ],
       "baseStats": {
@@ -491,13 +493,13 @@
       "normalTraits": [
         {
           "traitType": "持续叠加",
-          "traitDescription": "<休整期结束时>使已激活的【伊比利亚】层数+2"
+          "traitDescription": "<休整期结束时>使已激活的【伊比利亚】层数+3"
         }
       ],
       "eliteTraits": [
         {
           "traitType": "持续叠加",
-          "traitDescription": "<休整期结束时>使已激活的【伊比利亚】层数+4"
+          "traitDescription": "<休整期结束时>使已激活的【伊比利亚】层数+6"
         }
       ],
       "baseStats": {
@@ -548,7 +550,8 @@
       "position": "RANGED",
       "coreCovenants": [],
       "additionalCovenants": [
-        "奥术"
+        "奥术",
+        "灵巧"
       ],
       "selfSelected": false,
       "strategyOnly": false,
@@ -557,13 +560,13 @@
       "normalTraits": [
         {
           "traitType": "持续叠加",
-          "traitDescription": "<休整期结束时>使已激活的【奥术】层数+1"
+          "traitDescription": "<休整期结束时>使已激活的【奥术】【灵巧】层数+1"
         }
       ],
       "eliteTraits": [
         {
           "traitType": "持续叠加",
-          "traitDescription": "<休整期结束时>使已激活的【奥术】层数+2"
+          "traitDescription": "<休整期结束时>使已激活的【奥术】【灵巧】层数+2"
         }
       ],
       "baseStats": {
@@ -756,13 +759,21 @@
       "normalTraits": [
         {
           "traitType": "作战能力",
-          "traitDescription": "<战斗中>造成的伤害变为弱点伤害（根据敌人的防御力与法术抗性变换伤害类型）"
+          "traitDescription": "<战斗中>攻击力和生命上限+25%，造成的伤害变为弱点伤害（根据敌人的防御力与法术抗性变换伤害类型）"
+        },
+        {
+          "traitType": "作战能力",
+          "traitDescription": "<战斗中>攻击力和生命上限+25%"
         }
       ],
       "eliteTraits": [
         {
           "traitType": "作战能力",
-          "traitDescription": "<战斗中>造成的伤害变为弱点伤害（根据敌人的防御力与法术抗性变换伤害类型）"
+          "traitDescription": "<战斗中>攻击力和生命上限+50%，造成的伤害变为弱点伤害（根据敌人的防御力与法术抗性变换伤害类型）"
+        },
+        {
+          "traitType": "作战能力",
+          "traitDescription": "<战斗中>攻击力和生命上限+50%"
         }
       ],
       "baseStats": {
@@ -880,7 +891,9 @@
       "coreCovenants": [
         "炎"
       ],
-      "additionalCovenants": [],
+      "additionalCovenants": [
+        "坚守"
+      ],
       "selfSelected": false,
       "strategyOnly": false,
       "obtain": "",
@@ -888,13 +901,13 @@
       "normalTraits": [
         {
           "traitType": "单次叠加",
-          "traitDescription": "<获得时>【炎】层数+2"
+          "traitDescription": "<获得时>【炎】【坚守】层数+2"
         }
       ],
       "eliteTraits": [
         {
           "traitType": "单次叠加",
-          "traitDescription": "<获得时>【炎】层数+4"
+          "traitDescription": "<获得时>【炎】【坚守】层数+4"
         }
       ],
       "baseStats": {
@@ -953,14 +966,14 @@
       "equipmentSlotCount": 2,
       "normalTraits": [
         {
-          "traitType": "单次叠加",
-          "traitDescription": "<获得时>【聚合】层数+2"
+          "traitType": "整备能力",
+          "traitDescription": "<售出时>下回合额外获得1资金"
         }
       ],
       "eliteTraits": [
         {
-          "traitType": "单次叠加",
-          "traitDescription": "<获得时>【聚合】层数+4"
+          "traitType": "整备能力",
+          "traitDescription": "<售出时>下回合额外获得2资金"
         }
       ],
       "baseStats": {
@@ -1077,7 +1090,8 @@
       "position": "RANGED",
       "coreCovenants": [],
       "additionalCovenants": [
-        "迅捷"
+        "迅捷",
+        "灵巧"
       ],
       "selfSelected": false,
       "strategyOnly": false,
@@ -1086,13 +1100,13 @@
       "normalTraits": [
         {
           "traitType": "持续叠加",
-          "traitDescription": "<战斗中>每次开启技能时使已激活的【迅捷】层数+1（每回合至多叠加2层）"
+          "traitDescription": "<战斗中>每次开启技能时使已激活的【迅捷】【灵巧】层数+1（每回合至多叠加2层）"
         }
       ],
       "eliteTraits": [
         {
           "traitType": "持续叠加",
-          "traitDescription": "<战斗中>每次开启技能时使已激活的【迅捷】层数+2（每回合至多叠加4层）"
+          "traitDescription": "<战斗中>每次开启技能时使已激活的【迅捷】【灵巧】层数+2（每回合至多叠加4层）"
         }
       ],
       "baseStats": {
@@ -1144,7 +1158,9 @@
       "coreCovenants": [
         "叙拉古"
       ],
-      "additionalCovenants": [],
+      "additionalCovenants": [
+        "独行"
+      ],
       "selfSelected": false,
       "strategyOnly": false,
       "obtain": "",
@@ -1152,13 +1168,13 @@
       "normalTraits": [
         {
           "traitType": "单次叠加",
-          "traitDescription": "<获得时>【叙拉古】层数+2"
+          "traitDescription": "<获得时>【叙拉古】层数+3"
         }
       ],
       "eliteTraits": [
         {
           "traitType": "单次叠加",
-          "traitDescription": "<获得时>【叙拉古】层数+4"
+          "traitDescription": "<获得时>【叙拉古】层数+6"
         }
       ],
       "baseStats": {
@@ -1220,13 +1236,13 @@
       "normalTraits": [
         {
           "traitType": "持续叠加",
-          "traitDescription": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【莱塔尼亚】层数+1（每回合至多叠加1层）"
+          "traitDescription": "<战斗中>攻击范围内每有一名敌人被击倒，使已激活的【莱塔尼亚】层数+2（每回合至多叠加4层）"
         }
       ],
       "eliteTraits": [
         {
           "traitType": "持续叠加",
-          "traitDescription": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【莱塔尼亚】层数+2（每回合至多叠加2层）"
+          "traitDescription": "<战斗中>攻击范围内每有一名敌人被击倒，使已激活的【莱塔尼亚】层数+4（每回合至多叠加8层）"
         }
       ],
       "baseStats": {
@@ -1266,6 +1282,72 @@
       }
     },
     {
+      "charId": "char_4169_caledo",
+      "chessId": "chess_char_1_20_a",
+      "name": "镜匠",
+      "icon": "./assets/operators/char_4169_caledo.png",
+      "tier": 1,
+      "rarity": 5,
+      "profession": "TANK",
+      "professionZh": "重装",
+      "position": "MELEE",
+      "coreCovenants": [],
+      "additionalCovenants": [
+        "协防干员"
+      ],
+      "selfSelected": false,
+      "strategyOnly": false,
+      "obtain": "",
+      "equipmentSlotCount": 2,
+      "normalTraits": [
+        {
+          "traitType": "持续叠加",
+          "traitDescription": "<休整期结束时>使已激活的附加盟约层数+1"
+        }
+      ],
+      "eliteTraits": [
+        {
+          "traitType": "持续叠加",
+          "traitDescription": "<休整期结束时>使已激活的附加盟约层数+1（此干员在整备区也生效）"
+        }
+      ],
+      "baseStats": {
+        "maxHp": 3605,
+        "atk": 595,
+        "def": 518,
+        "magicResistance": 10.0,
+        "cost": 25,
+        "blockCnt": 3,
+        "attackSpeed": 100.0,
+        "baseAttackTime": 1.6,
+        "respawnTime": 70
+      },
+      "chessStats": {
+        "normal": {
+          "maxHp": 2454,
+          "atk": 450,
+          "def": 352,
+          "magicResistance": 10.0,
+          "cost": 23,
+          "blockCnt": 3,
+          "attackSpeed": 100.0,
+          "baseAttackTime": 1.6,
+          "respawnTime": 70
+        },
+        "elite": {
+          "maxHp": 3221,
+          "atk": 550,
+          "def": 463,
+          "magicResistance": 10.0,
+          "cost": 25,
+          "blockCnt": 3,
+          "attackSpeed": 100.0,
+          "baseAttackTime": 1.6,
+          "respawnTime": 70
+        }
+      }
+    },
+    {
       "charId": "char_499_kaitou",
       "chessId": "chess_char_2_01_a",
       "name": "折光",
@@ -1278,7 +1360,9 @@
       "coreCovenants": [
         "莱塔尼亚"
       ],
-      "additionalCovenants": [],
+      "additionalCovenants": [
+        "精准"
+      ],
       "selfSelected": false,
       "strategyOnly": false,
       "obtain": "",
@@ -1286,13 +1370,13 @@
       "normalTraits": [
         {
           "traitType": "持续叠加",
-          "traitDescription": "<休整期结束时>使已激活的【莱塔尼亚】层数+4"
+          "traitDescription": "<休整期结束时>使已激活的【莱塔尼亚】【精准】层数+3"
         }
       ],
       "eliteTraits": [
         {
           "traitType": "持续叠加",
-          "traitDescription": "<休整期结束时>使已激活的【莱塔尼亚】层数+8"
+          "traitDescription": "<休整期结束时>使已激活的【莱塔尼亚】【精准】层数+6"
         }
       ],
       "baseStats": {
@@ -1420,13 +1504,13 @@
       "normalTraits": [
         {
           "traitType": "持续叠加",
-          "traitDescription": "<战斗中>每次开启技能时使已激活的【萨尔贡】【坚守】层数+2（每回合至多叠加4层）"
+          "traitDescription": "<战斗中>每次开启技能时使已激活的【萨尔贡】【坚守】层数+5（每回合至多叠加5层）"
         }
       ],
       "eliteTraits": [
         {
           "traitType": "持续叠加",
-          "traitDescription": "<战斗中>每次开启技能时使已激活的【萨尔贡】【坚守】层数+4（每回合至多叠加8层）"
+          "traitDescription": "<战斗中>每次开启技能时使已激活的【萨尔贡】【坚守】层数+10（每回合至多叠加10层）"
         }
       ],
       "baseStats": {
@@ -1701,13 +1785,13 @@
       "normalTraits": [
         {
           "traitType": "持续叠加",
-          "traitDescription": "<刷新时>若为本回合首次主动刷新，使已激活的【莱塔尼亚】【叙拉古】层数+2（此干员在整备区也生效）"
+          "traitDescription": "<刷新时>若为本回合首次主动刷新，使已激活的【莱塔尼亚】【叙拉古】层数+3（此干员在整备区也生效）"
         }
       ],
       "eliteTraits": [
         {
           "traitType": "持续叠加",
-          "traitDescription": "<刷新时>若为本回合首次主动刷新，使已激活的【叙拉古】【莱塔尼亚】层数+4（此干员在整备区也生效）"
+          "traitDescription": "<刷新时>若为本回合首次主动刷新，使已激活的【叙拉古】【莱塔尼亚】层数+6（此干员在整备区也生效）"
         }
       ],
       "baseStats": {
@@ -1767,13 +1851,13 @@
       "normalTraits": [
         {
           "traitType": "整备能力",
-          "traitDescription": "<获得时>获得一次免费刷新"
+          "traitDescription": "<获得时>获得{showtag_value_1}次免费刷新（触发2次后升级，至多获得3次免费刷新）"
         }
       ],
       "eliteTraits": [
         {
           "traitType": "整备能力",
-          "traitDescription": "<获得时>获得两次免费刷新"
+          "traitDescription": "<获得时>获得{showtag_value_1}次免费刷新（触发2次后升级，至多获得3次免费刷新）"
         }
       ],
       "baseStats": {
@@ -1902,13 +1986,21 @@
       "normalTraits": [
         {
           "traitType": "作战能力",
-          "traitDescription": "<战斗中>【维多利亚】【谢拉格】每叠加5层，本干员攻击力+1%"
+          "traitDescription": "<获得时>自身所属盟约层数+4（无需激活盟约）；<战斗中>【维多利亚】【谢拉格】每叠加5层，本干员攻击力+1%"
+        },
+        {
+          "traitType": "单次叠加",
+          "traitDescription": "<获得时>自身所属盟约层数+4（无需激活盟约）"
         }
       ],
       "eliteTraits": [
         {
           "traitType": "作战能力",
-          "traitDescription": "<战斗中>【维多利亚】【谢拉格】每叠加5层，本干员攻击力+2%"
+          "traitDescription": "<获得时>自身所属盟约层数+8（无需激活盟约）；<战斗中>【维多利亚】【谢拉格】每叠加5层，本干员攻击力+2%"
+        },
+        {
+          "traitType": "单次叠加",
+          "traitDescription": "<获得时>自身所属盟约层数+8（无需激活盟约）"
         }
       ],
       "baseStats": {
@@ -2169,13 +2261,13 @@
       "normalTraits": [
         {
           "traitType": "整备能力",
-          "traitDescription": "<获得时>获得一件精准狙击镜"
+          "traitDescription": "<获得时>获得一件灵巧涡轮手套、精准狙击镜或随身身份牌"
         }
       ],
       "eliteTraits": [
         {
           "traitType": "整备能力",
-          "traitDescription": "<获得时>获得两件精准狙击镜"
+          "traitDescription": "<获得时>获得一件灵巧涡轮手套、精准狙击镜或随身身份牌，重复一次"
         }
       ],
       "baseStats": {
@@ -2300,14 +2392,14 @@
       "equipmentSlotCount": 2,
       "normalTraits": [
         {
-          "traitType": "单次叠加",
-          "traitDescription": "<获得时>【不屈】层数+4"
+          "traitType": "整备能力",
+          "traitDescription": "<休整期结束时>自身售出价格+1（自身售出价格至多为3）"
         }
       ],
       "eliteTraits": [
         {
-          "traitType": "单次叠加",
-          "traitDescription": "<获得时>【不屈】层数+8"
+          "traitType": "整备能力",
+          "traitDescription": "<休整期结束时>自身售出价格+2（自身售出价格至多为6）"
         }
       ],
       "baseStats": {
@@ -2413,74 +2505,8 @@
       }
     },
     {
-      "charId": "char_4221_ju",
-      "chessId": "chess_char_2_18_a",
-      "name": "矩",
-      "icon": "./assets/operators/op109.webp",
-      "tier": 2,
-      "rarity": 5,
-      "profession": "SNIPER",
-      "professionZh": "狙击",
-      "position": "RANGED",
-      "coreCovenants": [
-        "炎"
-      ],
-      "additionalCovenants": [],
-      "selfSelected": false,
-      "strategyOnly": false,
-      "obtain": "",
-      "equipmentSlotCount": 2,
-      "normalTraits": [
-        {
-          "traitType": "单次叠加",
-          "traitDescription": "<获得时>获得等同于当前调度中心等级的【炎】层数"
-        }
-      ],
-      "eliteTraits": [
-        {
-          "traitType": "单次叠加",
-          "traitDescription": "<获得时>获得等同于当前调度中心等级两倍的【炎】层数"
-        }
-      ],
-      "baseStats": {
-        "maxHp": 1600,
-        "atk": 990,
-        "def": 120,
-        "magicResistance": 0.0,
-        "cost": 25,
-        "blockCnt": 1,
-        "attackSpeed": 100.0,
-        "baseAttackTime": 2.4,
-        "respawnTime": 80
-      },
-      "chessStats": {
-        "normal": {
-          "maxHp": 1243,
-          "atk": 783,
-          "def": 95,
-          "magicResistance": 0.0,
-          "cost": 25,
-          "blockCnt": 1,
-          "attackSpeed": 100.0,
-          "baseAttackTime": 2.4,
-          "respawnTime": 80
-        },
-        "elite": {
-          "maxHp": 1499,
-          "atk": 933,
-          "def": 113,
-          "magicResistance": 0.0,
-          "cost": 25,
-          "blockCnt": 1,
-          "attackSpeed": 100.0,
-          "baseAttackTime": 2.4,
-          "respawnTime": 80
-        }
-      }
-    },
-    {
       "charId": "char_274_astesi",
-      "chessId": "chess_char_2_19_a",
+      "chessId": "chess_char_2_18_a",
       "name": "星极",
       "icon": "./assets/operators/op115.webp",
       "tier": 2,
@@ -2546,7 +2572,7 @@
     },
     {
       "charId": "char_4163_rosesa",
-      "chessId": "chess_char_2_20_a",
+      "chessId": "chess_char_2_19_a",
       "name": "瑰盐",
       "icon": "./assets/operators/op117.webp",
       "tier": 2,
@@ -2614,7 +2640,7 @@
     },
     {
       "charId": "char_195_glassb",
-      "chessId": "chess_char_2_21_a",
+      "chessId": "chess_char_2_20_a",
       "name": "真理",
       "icon": "./assets/operators/op124.webp",
       "tier": 2,
@@ -2625,7 +2651,9 @@
       "coreCovenants": [
         "乌萨斯"
       ],
-      "additionalCovenants": [],
+      "additionalCovenants": [
+        "奥术"
+      ],
       "selfSelected": false,
       "strategyOnly": false,
       "obtain": "",
@@ -2680,7 +2708,7 @@
     },
     {
       "charId": "char_333_sidero",
-      "chessId": "chess_char_2_22_a",
+      "chessId": "chess_char_2_21_a",
       "name": "铸铁",
       "icon": "./assets/operators/op130.webp",
       "tier": 2,
@@ -2698,14 +2726,14 @@
       "equipmentSlotCount": 2,
       "normalTraits": [
         {
-          "traitType": "持续叠加",
-          "traitDescription": "<休整期结束时>使已激活的【突袭】层数+3"
+          "traitType": "整备能力",
+          "traitDescription": "售出价格为2"
         }
       ],
       "eliteTraits": [
         {
-          "traitType": "持续叠加",
-          "traitDescription": "<休整期结束时>使已激活的【突袭】层数+6"
+          "traitType": "整备能力",
+          "traitDescription": "售出价格为4"
         }
       ],
       "baseStats": {
@@ -2746,7 +2774,7 @@
     },
     {
       "charId": "char_135_halo",
-      "chessId": "chess_char_2_23_a",
+      "chessId": "chess_char_2_22_a",
       "name": "星源",
       "icon": "./assets/operators/op134.webp",
       "tier": 2,
@@ -2756,7 +2784,8 @@
       "position": "RANGED",
       "coreCovenants": [],
       "additionalCovenants": [
-        "助力"
+        "助力",
+        "奇迹"
       ],
       "selfSelected": false,
       "strategyOnly": false,
@@ -2812,7 +2841,7 @@
     },
     {
       "charId": "char_218_cuttle",
-      "chessId": "chess_char_2_24_a",
+      "chessId": "chess_char_2_23_a",
       "name": "安哲拉",
       "icon": "./assets/operators/op139.webp",
       "tier": 2,
@@ -2875,6 +2904,74 @@
           "attackSpeed": 100.0,
           "baseAttackTime": 2.7,
           "respawnTime": 70
+        }
+      }
+    },
+    {
+      "charId": "char_4078_bdhkgt",
+      "chessId": "chess_char_2_24_a",
+      "name": "截云",
+      "icon": "./assets/operators/char_4078_bdhkgt.png",
+      "tier": 2,
+      "rarity": 5,
+      "profession": "SNIPER",
+      "professionZh": "狙击",
+      "position": "RANGED",
+      "coreCovenants": [
+        "炎"
+      ],
+      "additionalCovenants": [
+        "精准"
+      ],
+      "selfSelected": false,
+      "strategyOnly": false,
+      "obtain": "",
+      "equipmentSlotCount": 2,
+      "normalTraits": [
+        {
+          "traitType": "单次叠加",
+          "traitDescription": "<获得时>获得等同于当前调度中心等级的【炎】层数"
+        }
+      ],
+      "eliteTraits": [
+        {
+          "traitType": "单次叠加",
+          "traitDescription": "<获得时>获得等同于当前调度中心等级两倍的【炎】层数"
+        }
+      ],
+      "baseStats": {
+        "maxHp": 1650,
+        "atk": 835,
+        "def": 115,
+        "magicResistance": 0.0,
+        "cost": 30,
+        "blockCnt": 1,
+        "attackSpeed": 100.0,
+        "baseAttackTime": 2.8,
+        "respawnTime": 80
+      },
+      "chessStats": {
+        "normal": {
+          "maxHp": 1282,
+          "atk": 632,
+          "def": 94,
+          "magicResistance": 0.0,
+          "cost": 28,
+          "blockCnt": 1,
+          "attackSpeed": 100.0,
+          "baseAttackTime": 2.8,
+          "respawnTime": 80
+        },
+        "elite": {
+          "maxHp": 1546,
+          "atk": 777,
+          "def": 109,
+          "magicResistance": 0.0,
+          "cost": 30,
+          "blockCnt": 1,
+          "attackSpeed": 100.0,
+          "baseAttackTime": 2.8,
+          "respawnTime": 80
         }
       }
     },
@@ -3097,7 +3194,7 @@
         "伊比利亚"
       ],
       "additionalCovenants": [
-        "不屈"
+        "灵巧"
       ],
       "selfSelected": false,
       "strategyOnly": false,
@@ -3307,14 +3404,14 @@
       "equipmentSlotCount": 2,
       "normalTraits": [
         {
-          "traitType": "单次叠加",
-          "traitDescription": "<获得时>【谢拉格】层数+{showtag_value_1}（每次触发后升级，至多叠加12层）"
+          "traitType": "作战能力",
+          "traitDescription": "<战斗中>对每名敌人首次造成伤害时使目标陷入4秒寒冷"
         }
       ],
       "eliteTraits": [
         {
-          "traitType": "单次叠加",
-          "traitDescription": "<获得时>【谢拉格】层数+{showtag_value_1}（每次触发后升级，至多叠加12层）"
+          "traitType": "作战能力",
+          "traitDescription": "<战斗中>对每名敌人首次造成伤害时使目标陷入8秒寒冷"
         }
       ],
       "baseStats": {
@@ -3435,7 +3532,8 @@
         "谢拉格"
       ],
       "additionalCovenants": [
-        "协防干员"
+        "协防干员",
+        "迅捷"
       ],
       "selfSelected": false,
       "strategyOnly": false,
@@ -3723,14 +3821,14 @@
       "equipmentSlotCount": 2,
       "normalTraits": [
         {
-          "traitType": "整备能力",
-          "traitDescription": "<获得时>获得{showtag_value_1}次免费刷新（触发2次后升级，至多获得3次免费刷新）"
+          "traitType": "单次叠加",
+          "traitDescription": "<获得时>自身所属盟约层数+6（无需激活盟约）"
         }
       ],
       "eliteTraits": [
         {
-          "traitType": "整备能力",
-          "traitDescription": "<获得时>获得{showtag_value_1}次免费刷新（触发2次后升级，至多获得3次免费刷新）"
+          "traitType": "单次叠加",
+          "traitDescription": "<获得时>自身所属盟约层数+12（无需激活盟约）"
         }
       ],
       "baseStats": {
@@ -4182,74 +4280,8 @@
       }
     },
     {
-      "charId": "char_455_nothin",
-      "chessId": "chess_char_3_20_a",
-      "name": "乌有",
-      "icon": "./assets/operators/op103.webp",
-      "tier": 3,
-      "rarity": 5,
-      "profession": "SPECIAL",
-      "professionZh": "特种",
-      "position": "MELEE",
-      "coreCovenants": [
-        "炎"
-      ],
-      "additionalCovenants": [],
-      "selfSelected": false,
-      "strategyOnly": false,
-      "obtain": "",
-      "equipmentSlotCount": 2,
-      "normalTraits": [
-        {
-          "traitType": "整备能力",
-          "traitDescription": "<获得时>获得一枚“盟约之币”"
-        }
-      ],
-      "eliteTraits": [
-        {
-          "traitType": "整备能力",
-          "traitDescription": "<获得时>获得两枚“盟约之币”"
-        }
-      ],
-      "baseStats": {
-        "maxHp": 2398,
-        "atk": 725,
-        "def": 396,
-        "magicResistance": 0.0,
-        "cost": 8,
-        "blockCnt": 1,
-        "attackSpeed": 100.0,
-        "baseAttackTime": 1.0,
-        "respawnTime": 25
-      },
-      "chessStats": {
-        "normal": {
-          "maxHp": 1894,
-          "atk": 601,
-          "def": 336,
-          "magicResistance": 0.0,
-          "cost": 8,
-          "blockCnt": 1,
-          "attackSpeed": 100.0,
-          "baseAttackTime": 1.0,
-          "respawnTime": 25
-        },
-        "elite": {
-          "maxHp": 2270,
-          "atk": 694,
-          "def": 381,
-          "magicResistance": 0.0,
-          "cost": 8,
-          "blockCnt": 1,
-          "attackSpeed": 100.0,
-          "baseAttackTime": 1.0,
-          "respawnTime": 25
-        }
-      }
-    },
-    {
       "charId": "char_1036_fang2",
-      "chessId": "chess_char_3_21_a",
+      "chessId": "chess_char_3_20_a",
       "name": "历阵锐枪芬",
       "icon": "./assets/operators/op104.webp",
       "tier": 3,
@@ -4341,7 +4373,7 @@
     },
     {
       "charId": "char_4162_cathy",
-      "chessId": "chess_char_3_22_a",
+      "chessId": "chess_char_3_21_a",
       "name": "凯瑟琳",
       "icon": "./assets/operators/op107.webp",
       "tier": 3,
@@ -4409,7 +4441,7 @@
     },
     {
       "charId": "char_616_pithst",
-      "chessId": "chess_char_3_23_a",
+      "chessId": "chess_char_3_22_a",
       "name": "盟约·辅助干员",
       "icon": "./assets/operators/fa169469a620092e.webp",
       "tier": 3,
@@ -4475,7 +4507,7 @@
     },
     {
       "charId": "char_4016_kazema",
-      "chessId": "chess_char_3_24_a",
+      "chessId": "chess_char_3_23_a",
       "name": "风丸",
       "icon": "./assets/operators/op112.webp",
       "tier": 3,
@@ -4541,7 +4573,7 @@
     },
     {
       "charId": "char_4054_malist",
-      "chessId": "chess_char_3_25_a",
+      "chessId": "chess_char_3_24_a",
       "name": "至简",
       "icon": "./assets/operators/op119.webp",
       "tier": 3,
@@ -4607,7 +4639,7 @@
     },
     {
       "charId": "char_4245_alga",
-      "chessId": "chess_char_3_26_a",
+      "chessId": "chess_char_3_25_a",
       "name": "奥尔佳",
       "icon": "./assets/operators/op125.webp",
       "tier": 3,
@@ -4675,7 +4707,7 @@
     },
     {
       "charId": "char_488_buildr",
-      "chessId": "chess_char_3_27_a",
+      "chessId": "chess_char_3_26_a",
       "name": "青枳",
       "icon": "./assets/operators/op129.webp",
       "tier": 3,
@@ -4741,6 +4773,72 @@
       }
     },
     {
+      "charId": "char_308_swire",
+      "chessId": "chess_char_3_27_a",
+      "name": "诗怀雅",
+      "icon": "./assets/operators/char_308_swire.png",
+      "tier": 3,
+      "rarity": 5,
+      "profession": "WARRIOR",
+      "professionZh": "近卫",
+      "position": "MELEE",
+      "coreCovenants": [
+        "炎"
+      ],
+      "additionalCovenants": [],
+      "selfSelected": false,
+      "strategyOnly": false,
+      "obtain": "",
+      "equipmentSlotCount": 2,
+      "normalTraits": [
+        {
+          "traitType": "整备能力",
+          "traitDescription": "<获得时>获得一枚“盟约之币”"
+        }
+      ],
+      "eliteTraits": [
+        {
+          "traitType": "整备能力",
+          "traitDescription": "<获得时>获得两枚“盟约之币”"
+        }
+      ],
+      "baseStats": {
+        "maxHp": 1914,
+        "atk": 656,
+        "def": 413,
+        "magicResistance": 0.0,
+        "cost": 16,
+        "blockCnt": 2,
+        "attackSpeed": 100.0,
+        "baseAttackTime": 1.05,
+        "respawnTime": 70
+      },
+      "chessStats": {
+        "normal": {
+          "maxHp": 1378,
+          "atk": 551,
+          "def": 346,
+          "magicResistance": 0.0,
+          "cost": 16,
+          "blockCnt": 2,
+          "attackSpeed": 100.0,
+          "baseAttackTime": 1.05,
+          "respawnTime": 70
+        },
+        "elite": {
+          "maxHp": 1778,
+          "atk": 629,
+          "def": 396,
+          "magicResistance": 0.0,
+          "cost": 16,
+          "blockCnt": 2,
+          "attackSpeed": 100.0,
+          "baseAttackTime": 1.05,
+          "respawnTime": 70
+        }
+      }
+    },
+    {
       "charId": "char_4046_ebnhlz",
       "chessId": "chess_char_4_01_a",
       "name": "黑键",
@@ -4753,9 +4851,7 @@
       "coreCovenants": [
         "莱塔尼亚"
       ],
-      "additionalCovenants": [
-        "精准"
-      ],
+      "additionalCovenants": [],
       "selfSelected": false,
       "strategyOnly": false,
       "obtain": "",
@@ -4763,13 +4859,13 @@
       "normalTraits": [
         {
           "traitType": "持续叠加",
-          "traitDescription": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【莱塔尼亚】【精准】层数+1（每回合至多叠加8层）"
+          "traitDescription": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【莱塔尼亚】层数+1（每回合至多叠加14层）"
         }
       ],
       "eliteTraits": [
         {
           "traitType": "持续叠加",
-          "traitDescription": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【莱塔尼亚】【精准】层数+2（每回合至多叠加16层）"
+          "traitDescription": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【莱塔尼亚】层数+2（每回合至多叠加28层）"
         }
       ],
       "baseStats": {
@@ -4957,9 +5053,7 @@
       "coreCovenants": [
         "乌萨斯"
       ],
-      "additionalCovenants": [
-        "奥术"
-      ],
+      "additionalCovenants": [],
       "selfSelected": false,
       "strategyOnly": false,
       "obtain": "",
@@ -5161,9 +5255,7 @@
       "coreCovenants": [
         "炎"
       ],
-      "additionalCovenants": [
-        "坚守"
-      ],
+      "additionalCovenants": [],
       "selfSelected": false,
       "strategyOnly": false,
       "obtain": "",
@@ -5239,13 +5331,13 @@
       "normalTraits": [
         {
           "traitType": "持续叠加",
-          "traitDescription": "<战斗中>部署时使已激活的【萨尔贡】【不屈】盟约层数+4（每回合至多叠加12层）"
+          "traitDescription": "<战斗中>部署时使已激活的【萨尔贡】【不屈】盟约层数+6（每回合至多叠加12层）"
         }
       ],
       "eliteTraits": [
         {
           "traitType": "持续叠加",
-          "traitDescription": "<战斗中>部署时使已激活的【萨尔贡】【不屈】盟约层数+8（每回合至多叠加24层）"
+          "traitDescription": "<战斗中>部署时使已激活的【萨尔贡】【不屈】盟约层数+12（每回合至多叠加24层）"
         }
       ],
       "baseStats": {
@@ -5297,9 +5389,7 @@
       "coreCovenants": [
         "谢拉格"
       ],
-      "additionalCovenants": [
-        "迅捷"
-      ],
+      "additionalCovenants": [],
       "selfSelected": false,
       "strategyOnly": false,
       "obtain": "",
@@ -5365,9 +5455,7 @@
       "coreCovenants": [
         "阿戈尔"
       ],
-      "additionalCovenants": [
-        "不屈"
-      ],
+      "additionalCovenants": [],
       "selfSelected": false,
       "strategyOnly": false,
       "obtain": "",
@@ -5862,14 +5950,14 @@
       "equipmentSlotCount": 2,
       "normalTraits": [
         {
-          "traitType": "作战能力",
-          "traitDescription": "<战斗中>【迅捷】每叠加3层，本干员攻击力+1%"
+          "traitType": "持续叠加",
+          "traitDescription": "<休整期结束时>使已激活的【迅捷】层数+12"
         }
       ],
       "eliteTraits": [
         {
-          "traitType": "作战能力",
-          "traitDescription": "<战斗中>【迅捷】每叠加3层，本干员攻击力+2%"
+          "traitType": "持续叠加",
+          "traitDescription": "<休整期结束时>使已激活的【迅捷】层数+24"
         }
       ],
       "baseStats": {
@@ -5930,13 +6018,13 @@
       "normalTraits": [
         {
           "traitType": "持续叠加",
-          "traitDescription": "<战斗中>每次开启技能时使自身已激活的盟约层数+4（每场战斗至多叠加12层）"
+          "traitDescription": "<战斗中>每次开启技能时使自身已激活的盟约层数+4（每场战斗至多叠加8层）"
         }
       ],
       "eliteTraits": [
         {
           "traitType": "持续叠加",
-          "traitDescription": "<战斗中>每次开启技能时使自身已激活的盟约层数+8（每场战斗至多叠加24层）"
+          "traitDescription": "<战斗中>每次开启技能时使自身已激活的盟约层数+8（每场战斗至多叠加16层）"
         }
       ],
       "baseStats": {
@@ -6743,7 +6831,9 @@
       "coreCovenants": [
         "伊比利亚"
       ],
-      "additionalCovenants": [],
+      "additionalCovenants": [
+        "独行"
+      ],
       "selfSelected": false,
       "strategyOnly": false,
       "obtain": "",
@@ -6751,21 +6841,13 @@
       "normalTraits": [
         {
           "traitType": "作战能力",
-          "traitDescription": "<战斗中>周围12格每有一名敌人被击倒自身回复3点技力"
-        },
-        {
-          "traitType": "作战能力",
-          "traitDescription": ""
+          "traitDescription": "<战斗中>【伊比利亚】每叠加2层，本干员攻击力+1%"
         }
       ],
       "eliteTraits": [
         {
           "traitType": "作战能力",
-          "traitDescription": "<战斗中>周围12格每有一名敌人被击倒自身回复6点技力"
-        },
-        {
-          "traitType": "作战能力",
-          "traitDescription": ""
+          "traitDescription": "<战斗中>【伊比利亚】每叠加1层，本干员攻击力+1%"
         }
       ],
       "baseStats": {
@@ -6827,13 +6909,13 @@
       "normalTraits": [
         {
           "traitType": "持续叠加",
-          "traitDescription": "<休整期结束时>使已激活的【伊比利亚】叠加等同于场上所有干员售出价格的层数（每回合至多叠加12层）"
+          "traitDescription": "<休整期结束时>使已激活的【伊比利亚】【奥术】叠加等同于场上所有干员售出价格的层数（每回合至多叠加16层）"
         }
       ],
       "eliteTraits": [
         {
           "traitType": "持续叠加",
-          "traitDescription": "<休整期结束时>使已激活的【伊比利亚】叠加等同于场上所有干员售出价格2倍的层数（每回合至多叠加24层）"
+          "traitDescription": "<休整期结束时>使已激活的【伊比利亚】【奥术】叠加等同于场上所有干员售出价格2倍的层数（每回合至多叠加32层）"
         }
       ],
       "baseStats": {
@@ -7132,21 +7214,21 @@
       "normalTraits": [
         {
           "traitType": "持续叠加",
-          "traitDescription": "<战斗中>身前一格【谢拉格】【灵巧】干员每场战斗的叠层上限+75%"
+          "traitDescription": "<战斗中>自身及身前一格【谢拉格】【灵巧】干员每场战斗的叠层上限+75%"
         },
         {
           "traitType": "持续叠加",
-          "traitDescription": "<战斗中>身前一格【谢拉格】【灵巧】干员每场战斗的叠层上限+75%"
+          "traitDescription": "<战斗中>自身及身前一格【谢拉格】【灵巧】干员每场战斗的叠层上限+75%"
         }
       ],
       "eliteTraits": [
         {
           "traitType": "持续叠加",
-          "traitDescription": "<战斗中>身前一格【谢拉格】【灵巧】干员每场战斗的叠层上限+150%"
+          "traitDescription": "<战斗中>自身及身前一格【谢拉格】【灵巧】干员每场战斗的叠层上限+150%"
         },
         {
           "traitType": "持续叠加",
-          "traitDescription": "<战斗中>身前一格【谢拉格】【灵巧】干员每场战斗的叠层上限+150%"
+          "traitDescription": "<战斗中>自身及身前一格【谢拉格】【灵巧】干员每场战斗的叠层上限+150%"
         }
       ],
       "baseStats": {
@@ -7415,7 +7497,9 @@
       "coreCovenants": [
         "叙拉古"
       ],
-      "additionalCovenants": [],
+      "additionalCovenants": [
+        "聚合"
+      ],
       "selfSelected": false,
       "strategyOnly": false,
       "obtain": "",
@@ -7491,13 +7575,13 @@
       "normalTraits": [
         {
           "traitType": "作战能力",
-          "traitDescription": "<战斗中>【叙拉古】【突袭】每叠加3层，本干员攻击力+1%"
+          "traitDescription": "<战斗中>【叙拉古】【突袭】每叠加2层，本干员攻击力+1%"
         }
       ],
       "eliteTraits": [
         {
           "traitType": "作战能力",
-          "traitDescription": "<战斗中>【叙拉古】【突袭】每叠加3层，本干员攻击力+2%"
+          "traitDescription": "<战斗中>【叙拉古】【突袭】每叠加2层，本干员攻击力+2%"
         }
       ],
       "baseStats": {
@@ -7692,14 +7776,14 @@
       "equipmentSlotCount": 2,
       "normalTraits": [
         {
-          "traitType": "作战能力",
-          "traitDescription": "<战斗中>【灵巧】【不屈】每叠加3层，本干员攻击力+1%"
+          "traitType": "持续叠加",
+          "traitDescription": "<休整期结束时>使自身已激活的盟约层数+12"
         }
       ],
       "eliteTraits": [
         {
-          "traitType": "作战能力",
-          "traitDescription": "<战斗中>【灵巧】【不屈】每叠加3层，本干员攻击力+2%"
+          "traitType": "持续叠加",
+          "traitDescription": "<休整期结束时>使自身已激活的盟约层数+24"
         }
       ],
       "baseStats": {
@@ -7817,7 +7901,8 @@
       "position": "RANGED",
       "coreCovenants": [],
       "additionalCovenants": [
-        "奥术"
+        "奥术",
+        "迅捷"
       ],
       "selfSelected": false,
       "strategyOnly": false,
@@ -7893,14 +7978,14 @@
       "equipmentSlotCount": 2,
       "normalTraits": [
         {
-          "traitType": "作战能力",
-          "traitDescription": "<战斗中>【炎】【投资人】每叠加3层，本干员攻击力+1%"
+          "traitType": "整备能力",
+          "traitDescription": "<休整期结束时>使下个休整期额外获得1资金（此特质在整备区也生效）"
         }
       ],
       "eliteTraits": [
         {
-          "traitType": "作战能力",
-          "traitDescription": "<战斗中>【炎】【投资人】每叠加3层，本干员攻击力+2%"
+          "traitType": "整备能力",
+          "traitDescription": "<休整期结束时>使下个休整期额外获得2资金（此特质在整备区也生效）"
         }
       ],
       "baseStats": {
@@ -8236,13 +8321,21 @@
       "normalTraits": [
         {
           "traitType": "持续叠加",
-          "traitDescription": "<休整期结束时>整备区每有一名干员，使已激活的【卡西米尔】【迅捷】层数+1"
+          "traitDescription": "<休整期结束时>整备区每有一名干员，使已激活的【卡西米尔】层数+2，【迅捷】层数+1"
+        },
+        {
+          "traitType": "持续叠加",
+          "traitDescription": "<休整期结束时>整备区每有一名干员，使已激活的【迅捷】层数+1"
         }
       ],
       "eliteTraits": [
         {
           "traitType": "持续叠加",
-          "traitDescription": "<休整期结束时>整备区每有一名干员，使已激活的【卡西米尔】【迅捷】层数+2"
+          "traitDescription": "<休整期结束时>整备区每有一名干员，使已激活的【卡西米尔】层数+4，【迅捷】层数+2"
+        },
+        {
+          "traitType": "持续叠加",
+          "traitDescription": "<休整期结束时>整备区每有一名干员，使已激活的【迅捷】层数+2"
         }
       ],
       "baseStats": {
@@ -8304,13 +8397,21 @@
       "normalTraits": [
         {
           "traitType": "持续叠加",
-          "traitDescription": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【乌萨斯】【迅捷】层数+1（每场战斗至多叠加16层）"
+          "traitDescription": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【乌萨斯】层数+1（每场战斗至多叠加16层），【迅捷】层数+1（每场战斗至多叠加8层）"
+        },
+        {
+          "traitType": "持续叠加",
+          "traitDescription": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【迅捷】层数+1（每场战斗至多叠加8层）"
         }
       ],
       "eliteTraits": [
         {
           "traitType": "持续叠加",
-          "traitDescription": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【乌萨斯】【迅捷】层数+2（每场战斗至多叠加32层）"
+          "traitDescription": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【乌萨斯】层数+2（每场战斗至多叠加32层），【迅捷】层数+2（每场战斗至多叠加16层）"
+        },
+        {
+          "traitType": "持续叠加",
+          "traitDescription": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【迅捷】层数+2（每场战斗至多叠加16层）"
         }
       ],
       "baseStats": {
@@ -8438,13 +8539,13 @@
       "normalTraits": [
         {
           "traitType": "持续叠加",
-          "traitDescription": "<休整期结束时>使已激活的【伊比利亚】【迅捷】层数+12"
+          "traitDescription": "<休整期结束时>使已激活的【伊比利亚】【迅捷】层数+16"
         }
       ],
       "eliteTraits": [
         {
           "traitType": "持续叠加",
-          "traitDescription": "<休整期结束时>使已激活的【伊比利亚】【迅捷】层数+24"
+          "traitDescription": "<休整期结束时>使已激活的【伊比利亚】【迅捷】层数+32"
         }
       ],
       "baseStats": {
@@ -8767,7 +8868,9 @@
       "coreCovenants": [
         "叙拉古"
       ],
-      "additionalCovenants": [],
+      "additionalCovenants": [
+        "奥术"
+      ],
       "selfSelected": false,
       "strategyOnly": false,
       "obtain": "",
@@ -9261,13 +9364,13 @@
       "normalTraits": [
         {
           "traitType": "持续叠加",
-          "traitDescription": "<战斗中>每击倒一名敌人使已激活的【突袭】【不屈】层数+4（每回合至多叠加16层）"
+          "traitDescription": "<战斗中>部署时使已激活的【突袭】【不屈】层数+4（每回合至多叠加16层）"
         }
       ],
       "eliteTraits": [
         {
           "traitType": "持续叠加",
-          "traitDescription": "<战斗中>每击倒一名敌人使已激活的【突袭】【不屈】层数+8（每回合至多叠加32层）"
+          "traitDescription": "<战斗中>部署时使已激活的【突袭】【不屈】层数+8（每回合至多叠加32层）"
         }
       ],
       "baseStats": {
@@ -9328,14 +9431,22 @@
       "equipmentSlotCount": 2,
       "normalTraits": [
         {
-          "traitType": "作战能力",
-          "traitDescription": "<战斗中>【卡西米尔】【谢拉格】【莱塔尼亚】每叠加6层，本干员技力自然回复速度+0.01/秒，生命上限+1%"
+          "traitType": "单次叠加",
+          "traitDescription": "<获得时>自身所属盟约层数+8（无需激活盟约）\n<战斗中>部署时使自身已激活的盟约层数+8（每场战斗至多叠加24层）"
+        },
+        {
+          "traitType": "持续叠加",
+          "traitDescription": "<战斗中>部署时使自身已激活的盟约层数+8（每场战斗至多叠加24层）"
         }
       ],
       "eliteTraits": [
         {
-          "traitType": "作战能力",
-          "traitDescription": "<战斗中>【卡西米尔】【谢拉格】【莱塔尼亚】每叠加3层，本干员技力自然回复速度+0.01/秒，生命上限+1%"
+          "traitType": "单次叠加",
+          "traitDescription": "<获得时>自身所属盟约层数+16（无需激活盟约）\n<战斗中>部署时使自身已激活的盟约层数+16（每场战斗至多叠加48层）"
+        },
+        {
+          "traitType": "持续叠加",
+          "traitDescription": "<战斗中>部署时使自身已激活的盟约层数+16（每场战斗至多叠加48层）"
         }
       ],
       "baseStats": {
@@ -9590,7 +9701,8 @@
       "position": "RANGED",
       "coreCovenants": [],
       "additionalCovenants": [
-        "精准"
+        "精准",
+        "迅捷"
       ],
       "selfSelected": false,
       "strategyOnly": false,
@@ -9599,13 +9711,13 @@
       "normalTraits": [
         {
           "traitType": "作战能力",
-          "traitDescription": "<战斗中>【精准】每叠加4层，本干员技力自然回复速度+0.01/秒"
+          "traitDescription": "<战斗中>【精准】【迅捷】每叠加5层，本干员攻击力+1%"
         }
       ],
       "eliteTraits": [
         {
           "traitType": "作战能力",
-          "traitDescription": "<战斗中>【精准】每叠加2层，本干员技力自然回复速度+0.01/秒"
+          "traitDescription": "<战斗中>【精准】【迅捷】每叠加5层，本干员攻击力+2%"
         }
       ],
       "baseStats": {

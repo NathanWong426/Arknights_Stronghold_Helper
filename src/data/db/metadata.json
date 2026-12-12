@@ -1,18 +1,18 @@
 {
   "schemaVersion": "2.0.0",
-  "prtsDataVersion": "Stream://torappu-data/v079/rel79.0\nChange:128540 on 2026/11/13\nVersionControl:79.4.0",
-  "season": "act3autochess (V3_1)",
+  "prtsDataVersion": "Stream://torappu-data/v080/rel80.0\nChange:130334 on 2026/12/04\nVersionControl:80.2.0",
+  "season": "act3autochess (V3_1_1)",
   "seasonCode": "act3autochess",
-  "versionCode": "V3_1",
-  "syncedAt": "2026-11-24T10:59:38.211791+00:00",
+  "versionCode": "V3_1_1",
+  "syncedAt": "2026-12-12T13:00:21.387959+00:00",
   "counts": {
     "covenants": 26,
-    "characters": 468,
-    "operators": 143,
-    "regularOperators": 143,
+    "characters": 471,
+    "operators": 144,
+    "regularOperators": 144,
     "selfSelectedOperators": 0,
     "equipment": 70,
-    "enemies": 318,
+    "enemies": 317,
     "bossEnemies": 16,
     "specialEnemies": 93,
     "bounties": 122,
@@ -22,39 +22,39 @@
   "sources": [
     {
       "url": "https://torappu.prts.wiki/gamedata/latest/excel/activity_table.json",
-      "lastModified": "Mon, 16 Nov 2026 08:03:49 GMT",
-      "etag": "\"6afab8e5.2057a7df-847aad\"",
-      "sha256": "01c55be2b78300f6806c88eae7d87f4920339167cc338b6a740bd6707af47061"
+      "lastModified": "Wed, 09 Dec 2026 08:03:24 GMT",
+      "etag": "\"6b190b4c.23a51780-9e367d\"",
+      "sha256": "c17aab6ada24abbf7f4798f9f354609e1582cf774b3afec7308bd43fb6de3795"
     },
     {
       "url": "https://torappu.prts.wiki/gamedata/latest/excel/character_table.json",
-      "lastModified": "Mon, 16 Nov 2026 08:03:00 GMT",
-      "etag": "\"6afab8b4.2aaeaaba-7db4b8\"",
-      "sha256": "0349615d87b40bc6c2e995b18ace08f15fd3446e8279af45f64001570bf54537"
+      "lastModified": "Wed, 09 Dec 2026 08:03:03 GMT",
+      "etag": "\"6b190b37.1b028680-809b55\"",
+      "sha256": "a27f7eb855aa19b30924dcc324ca28976a4020bd1ab7cb86fb0b616628488027"
     },
     {
       "url": "https://torappu.prts.wiki/gamedata/latest/excel/range_table.json",
-      "lastModified": "Mon, 16 Nov 2026 08:03:53 GMT",
-      "etag": "\"6afab8e9.1dc829b8-49d5\"",
+      "lastModified": "Wed, 09 Dec 2026 08:03:28 GMT",
+      "etag": "\"6b190b50.0f51839d-49d5\"",
       "sha256": "d4f11b1e396a20aac4d6ec8ba62fde0e6d39d7dc80caf2cca0a4b3e0c4ba7b20"
     },
     {
       "url": "https://torappu.prts.wiki/gamedata/latest/excel/enemy_handbook_table.json",
-      "lastModified": "Mon, 16 Nov 2026 08:03:34 GMT",
-      "etag": "\"6afab8d6.39aa487a-15d662\"",
-      "sha256": "60b5b779dc2a27bc8edf6f8796d2dd0a60126355a73d5c48b1a03204cc78a226"
+      "lastModified": "Wed, 09 Dec 2026 08:03:12 GMT",
+      "etag": "\"6b190b40.15675d54-161659\"",
+      "sha256": "8b8179defc18fe9e3ea3217e1a4dc3938b00746699acca704fae474cbddb38ba"
     },
     {
       "url": "https://torappu.prts.wiki/gamedata/latest/levels/enemydata/enemy_database.json",
-      "lastModified": "Mon, 16 Nov 2026 08:03:39 GMT",
-      "etag": "\"6afab8db.2a781012-692219\"",
-      "sha256": "d499651643c8cec5444dad5908a2fc3c7fc7718d22d8ab321d087f0fea1f9df5"
+      "lastModified": "Wed, 09 Dec 2026 08:03:12 GMT",
+      "etag": "\"6b190b40.0132aaa4-6c0de1\"",
+      "sha256": "1182ee06e80b7b7c88b6b4226b9846bb5c8049e82d8485ca3206124c7d55f9e9"
     },
     {
       "url": "https://torappu.prts.wiki/gamedata/latest/excel/gamedata_const.json",
-      "lastModified": "Mon, 16 Nov 2026 08:03:51 GMT",
-      "etag": "\"6afab8e7.20950349-b12f\"",
-      "sha256": "7de03d62a909710ded640967f64bccfa73d02166ad76b7ed6b66fe8ee8388868"
+      "lastModified": "Wed, 09 Dec 2026 08:03:31 GMT",
+      "etag": "\"6b190b53.254fb479-b377\"",
+      "sha256": "11e57861b7c308b73542248ccb15608762d6607035d38ab9a96ef384a4348f2e"
     }
   ]
 }
