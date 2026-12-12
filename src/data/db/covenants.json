@@ -1,0 +1,2451 @@
+{
+  "covenants": [
+    {
+      "id": "yanShip",
+      "name": "炎",
+      "kind": "core",
+      "icon": "./assets/covenants/yanShip.png",
+      "minimumCount": 3,
+      "maximumCount": null,
+      "thresholds": [
+        3,
+        6
+      ],
+      "stackMilestones": [],
+      "benchActive": false,
+      "coreActivationBonus": 0,
+      "requiresElite": false,
+      "powerIdList": [
+        "yan",
+        "sui",
+        "lungmen",
+        "lee",
+        "lgd"
+      ],
+      "officialDesc": "【炎】干员攻击力提升（受层数影响）\n<在场6名不同【炎】干员>战斗开始时，【炎】干员每次攻击时造成攻击力一定比例的随机元素损伤；全场敌人元素损伤恢复速度提升（受层数影响）",
+      "effects": [
+        {
+          "condition": "",
+          "text": "【炎】干员攻击力+(23+0.9×层数)%"
+        },
+        {
+          "condition": "在场6名不同的【炎】干员",
+          "text": "战斗开始时，【炎】干员每次攻击时造成攻击力6%的随机元素损伤；全场敌人元素损伤恢复速度增加(40+0.3×层数)%"
+        }
+      ],
+      "blackboardParams": [
+        {
+          "key": "atk_base",
+          "value": 0.23
+        },
+        {
+          "key": "atk_per_stack",
+          "value": 0.009
+        },
+        {
+          "key": "ex_atk_scale_base",
+          "value": 0.06
+        },
+        {
+          "key": "ex_atk_scale_per_stack",
+          "value": 0.0
+        },
+        {
+          "key": "ex_atk_scale_max",
+          "value": 10.0
+        },
+        {
+          "key": "power_bond_char_cnt",
+          "value": 6.0
+        },
+        {
+          "key": "power_bond_char_cnt",
+          "value": 6.0
+        },
+        {
+          "key": "ep_break_recover_speed_base",
+          "value": 0.4
+        },
+        {
+          "key": "ep_break_recover_speed_per_stack",
+          "value": 0.003
+        },
+        {
+          "key": "ep_break_recover_speed_max",
+          "value": 10.0
+        }
+      ]
+    },
+    {
+      "id": "sargonShip",
+      "name": "萨尔贡",
+      "kind": "core",
+      "icon": "./assets/covenants/sargonShip.png",
+      "minimumCount": 3,
+      "maximumCount": null,
+      "thresholds": [
+        3,
+        6
+      ],
+      "stackMilestones": [],
+      "benchActive": false,
+      "coreActivationBonus": 0,
+      "requiresElite": false,
+      "powerIdList": [
+        "sargon"
+      ],
+      "officialDesc": "【萨尔贡】干员开启技能时，所有【萨尔贡】干员攻击速度提升（有上限），持续一定时间（受层数影响）\n<在场6名不同【萨尔贡】干员>【萨尔贡】干员每次开启技能时，将在攻击范围内制造一个流沙地面。位于流沙地面上的敌人受到一定的迟钝效果（受层数影响），每5秒造成一次法术伤害（受层数影响）并束缚1秒；【萨尔贡】干员技能持续期间，攻击范围内的流沙地面使敌人的迟钝效果变为2倍，每秒受到一定法术伤害（受层数影响）",
+      "effects": [
+        {
+          "condition": "",
+          "text": "【萨尔贡】干员开启技能时，所有【萨尔贡】干员攻击速度+12（至多+300），持续(5+0.22×层数)秒"
+        },
+        {
+          "condition": "在场6名不同的【萨尔贡】干员",
+          "text": "【萨尔贡】干员每次开启技能时，在攻击范围内制造一个流沙地面。位于流沙地面上的敌人受到(20+0.025×层数)%的迟钝效果，每5秒造成一次(5000+25×层数)点法术伤害并束缚1秒；【萨尔贡】干员技能持续期间，攻击范围内的流沙地面使敌人的迟钝效果变为2倍，每秒受到(800+4×层数)点法术伤害"
+        }
+      ],
+      "blackboardParams": [
+        {
+          "key": "base_time",
+          "value": 5.0
+        },
+        {
+          "key": "time_per_stack",
+          "value": 0.22
+        },
+        {
+          "key": "max_buff_stack_cnt",
+          "value": 25.0
+        },
+        {
+          "key": "base_attack_speed",
+          "value": 12.0
+        },
+        {
+          "key": "power_bond_char_cnt",
+          "value": 6.0
+        },
+        {
+          "key": "power_bond_char_cnt",
+          "value": 6.0
+        },
+        {
+          "key": "act3autochess_bond_eff_sargon_power[tile_buff][slow].slow_base",
+          "value": 0.2
+        },
+        {
+          "key": "act3autochess_bond_eff_sargon_power[tile_buff][slow].slow_per_stack",
+          "value": 0.00025
+        },
+        {
+          "key": "act3autochess_bond_eff_sargon_power[tile_buff][slow].slow_max",
+          "value": 0.6
+        },
+        {
+          "key": "act3autochess_bond_eff_sargon_power[tile_buff][mag_damage].unmovable_duration",
+          "value": 1.0
+        },
+        {
+          "key": "act3autochess_bond_eff_sargon_power[tile_buff][mag_damage].magic_damage_base",
+          "value": 5000.0
+        },
+        {
+          "key": "act3autochess_bond_eff_sargon_power[tile_buff][mag_damage].magic_damage_per_stack",
+          "value": 25.0
+        },
+        {
+          "key": "act3autochess_bond_eff_sargon_power[tile_buff][mag_damage].magic_damage_max",
+          "value": 100000.0
+        },
+        {
+          "key": "act3autochess_bond_eff_sargon_power[tile_buff][mag_damage].interval",
+          "value": 5.0
+        },
+        {
+          "key": "act3autochess_bond_eff_sargon_power[tile_buff][mag_damage].first_trigger_interval",
+          "value": 5.0
+        },
+        {
+          "key": "act3autochess_bond_eff_sargon_power[tile_buff][mag_damage_2].magic_damage_base",
+          "value": 800.0
+        },
+        {
+          "key": "act3autochess_bond_eff_sargon_power[tile_buff][mag_damage_2].magic_damage_per_stack",
+          "value": 4.0
+        },
+        {
+          "key": "act3autochess_bond_eff_sargon_power[tile_buff][mag_damage_2].magic_damage_max",
+          "value": 100000.0
+        }
+      ]
+    },
+    {
+      "id": "victoriaShip",
+      "name": "维多利亚",
+      "kind": "core",
+      "icon": "./assets/covenants/victoriaShip.png",
+      "minimumCount": 3,
+      "maximumCount": null,
+      "thresholds": [
+        3,
+        6
+      ],
+      "stackMilestones": [],
+      "benchActive": false,
+      "coreActivationBonus": 0,
+      "requiresElite": false,
+      "powerIdList": [
+        "victoria",
+        "glasgow"
+      ],
+      "officialDesc": "携带装备的【维多利亚】干员造成的伤害提升（受层数影响）\n<每叠加25层>获得1件带有随机效果的维式重锤\n<在场6名不同【维多利亚】干员>【维多利亚】干员每携带1件装备攻击力提升，携带进阶装备时额外提升",
+      "effects": [
+        {
+          "condition": "",
+          "text": "携带装备的【维多利亚】干员伤害提升至(125+0.8×层数)%"
+        },
+        {
+          "condition": "每叠加25层",
+          "text": "获得一件带有随机特殊效果的维式重锤"
+        },
+        {
+          "condition": "在场6名不同【维多利亚】干员",
+          "text": "【维多利亚】干员每携带1件装备攻击力+40%，携带进阶装备改为+80%"
+        }
+      ],
+      "blackboardParams": [
+        {
+          "key": "damage_scale_per_stack",
+          "value": 0.008
+        },
+        {
+          "key": "base_damage_scale",
+          "value": 1.25
+        },
+        {
+          "key": "power_bond_char_cnt",
+          "value": 6.0
+        },
+        {
+          "key": "atk_normal_equip",
+          "value": 0.4
+        },
+        {
+          "key": "atk_golden_equip",
+          "value": 0.4
+        },
+        {
+          "key": "layer",
+          "value": 25.0
+        },
+        {
+          "key": "count",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": "kjeragShip",
+      "name": "谢拉格",
+      "kind": "core",
+      "icon": "./assets/covenants/kjeragShip.png",
+      "minimumCount": 3,
+      "maximumCount": null,
+      "thresholds": [
+        3,
+        6
+      ],
+      "stackMilestones": [],
+      "benchActive": false,
+      "coreActivationBonus": 0,
+      "requiresElite": false,
+      "powerIdList": [
+        "kjerag",
+        "karlan"
+      ],
+      "officialDesc": "【谢拉格】干员造成的伤害提升，对寒冷、冻结敌人获得额外提升（受层数影响）\n<每叠加100层>获得1件谢拉格不融冰\n<在场6名不同【谢拉格】干员>战斗开始时召唤可自主行动的雪山巨人（攻击力和生命值受层数影响）；雪山巨人将在巨人和雪山形态间转换\n雪山形态：可以阻挡敌人并造成溅射伤害，攻击被冻结的敌人时造成高额法术伤害并解除目标的冻结状态\n巨人形态：可以移动并对敌人造成远程溅射伤害",
+      "effects": [
+        {
+          "condition": "",
+          "text": "【谢拉格】干员伤害提升至125%，对寒冷和冻结敌人额外提升至(135+1×层数)%"
+        },
+        {
+          "condition": "每叠加100层",
+          "text": "获得一件谢拉格不融冰"
+        },
+        {
+          "condition": "在场6名不同的【谢拉格】干员",
+          "text": "战斗开始时召唤可自主行动的雪山巨人，其攻击力和生命值随谢拉格层数提升而提升。雪山巨人将在巨人和雪山形态转换，雪山形态可以阻挡敌人并造成溅射伤害，雪山形态攻击被冻结的敌人时造成高额法术伤害并解除目标的冻结状态；巨人形态可以移动并对敌人造成远程溅射伤害"
+        }
+      ],
+      "blackboardParams": [
+        {
+          "key": "base_damage_scale",
+          "value": 1.25
+        },
+        {
+          "key": "base_ex_damage_scale",
+          "value": 1.35
+        },
+        {
+          "key": "ex_damage_scale_per_stack",
+          "value": 0.01
+        },
+        {
+          "key": "power_bond_char_cnt",
+          "value": 6.0
+        },
+        {
+          "key": "power_bond_char_cnt",
+          "value": 6.0
+        },
+        {
+          "key": "layer",
+          "value": 100.0
+        },
+        {
+          "key": "count",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": "egirShip",
+      "name": "阿戈尔",
+      "kind": "core",
+      "icon": "./assets/covenants/egirShip.png",
+      "minimumCount": 3,
+      "maximumCount": null,
+      "thresholds": [
+        3,
+        6
+      ],
+      "stackMilestones": [],
+      "benchActive": false,
+      "coreActivationBonus": 0,
+      "requiresElite": false,
+      "powerIdList": [
+        "egir",
+        "abyssal"
+      ],
+      "officialDesc": "【阿戈尔】干员生命值提升（受层数影响）\n战斗开始时，【阿戈尔】干员会依次吞噬身前一格干员对其造成5000点物理伤害并获得其基础攻击力和阻挡数，并叠加等于被吞噬者等阶的盟约层数（【阿戈尔】之间优先对更靠左和靠上的干员发起吞噬）\n<在场6名不同【阿戈尔】干员>前3名【阿戈尔】干员首次被击倒时立刻复活",
+      "effects": [
+        {
+          "condition": "",
+          "text": "【阿戈尔】干员生命值+(35+1×层数)%"
+        },
+        {
+          "condition": "",
+          "text": "战斗开始时【阿戈尔】干员依次吞噬身前一格干员造成5000点物理伤害并获得其基础攻击力和阻挡数，并叠加等于被吞噬者等阶的盟约层数（【阿戈尔】之间优先对更靠左和靠上的干员发起吞噬）"
+        },
+        {
+          "condition": "在场6名不同【阿戈尔】干员",
+          "text": "前3名【阿戈尔】干员首次被击倒时立刻复活"
+        }
+      ],
+      "blackboardParams": [
+        {
+          "key": "base_max_hp",
+          "value": 0.35
+        },
+        {
+          "key": "max_hp_per_stack",
+          "value": 0.01
+        },
+        {
+          "key": "damage_value",
+          "value": 5000.0
+        },
+        {
+          "key": "power_bond_char_cnt",
+          "value": 6.0
+        },
+        {
+          "key": "max_free_respawn_cnt",
+          "value": 3.0
+        }
+      ]
+    },
+    {
+      "id": "siracusaShip",
+      "name": "叙拉古",
+      "kind": "core",
+      "icon": "./assets/covenants/siracusaShip.png",
+      "minimumCount": 3,
+      "maximumCount": null,
+      "thresholds": [
+        3,
+        6
+      ],
+      "stackMilestones": [],
+      "benchActive": false,
+      "coreActivationBonus": 0,
+      "requiresElite": false,
+      "powerIdList": [
+        "siracusa",
+        "chiave"
+      ],
+      "officialDesc": "【叙拉古】干员部署后攻击速度提升，持续一定时间（受层数影响）\n<在场6名不同【叙拉古】干员>每次攻击时有一定概率为敌人随机附加一个异常状态，持续一定时间（受层数影响）；当敌人存在2种或以上异常状态时，每秒对自身及周围造成一次真实伤害（受层数影响）",
+      "effects": [
+        {
+          "condition": "",
+          "text": "【叙拉古】干员部署后攻击速度+(25+0.8×层数)，持续(32+0.4×层数)秒"
+        },
+        {
+          "condition": "在场6名不同的【叙拉古】干员",
+          "text": "每次攻击时有30%概率为敌人随机附加一个异常状态，持续(1+0.0018×层数)秒；敌人存在2种或以上异常状态时，每秒对自身及周围一定范围内的敌人造成(800+10×层数)点真实伤害"
+        }
+      ],
+      "blackboardParams": [
+        {
+          "key": "base_duration",
+          "value": 32.0
+        },
+        {
+          "key": "duration_per_stack",
+          "value": 0.4
+        },
+        {
+          "key": "base_attack_speed",
+          "value": 25.0
+        },
+        {
+          "key": "attack_speed_per_stack",
+          "value": 0.8
+        },
+        {
+          "key": "power_bond_char_cnt",
+          "value": 6.0
+        },
+        {
+          "key": "prob",
+          "value": 0.3
+        },
+        {
+          "key": "ab_buff_duration_per_stack",
+          "value": 0.0018
+        },
+        {
+          "key": "ab_buff_duration_base",
+          "value": 1.0
+        },
+        {
+          "key": "ab_buff_duration_max",
+          "value": 100.0
+        },
+        {
+          "key": "abnormal_buff_count_limit",
+          "value": 2.0
+        },
+        {
+          "key": "damage_value_per_stack",
+          "value": 10.0
+        },
+        {
+          "key": "damage_value_base",
+          "value": 800.0
+        }
+      ]
+    },
+    {
+      "id": "kazimierzShip",
+      "name": "卡西米尔",
+      "kind": "core",
+      "icon": "./assets/covenants/kazimierzShip.png",
+      "minimumCount": 3,
+      "maximumCount": null,
+      "thresholds": [
+        3,
+        6
+      ],
+      "stackMilestones": [],
+      "benchActive": false,
+      "coreActivationBonus": 0,
+      "requiresElite": false,
+      "powerIdList": [
+        "kazimierz",
+        "pinus"
+      ],
+      "officialDesc": "每次有干员部署时，【卡西米尔】干员攻击力提升持续至战斗结束（上限受层数影响）\n<在场6名不同【卡西米尔】干员>【卡西米尔】地面干员被击倒时离场，并召唤整备区最右侧的【卡西米尔】干员上场（不改变当前盟约的激活状态）；【卡西米尔】干员开启技能或部署后30秒内攻击时附带攻击力65%的真实伤害",
+      "effects": [
+        {
+          "condition": "",
+          "text": "每次有干员部署时【卡西米尔】干员攻击力+20%（至多+(50+1×层数)%），持续至战斗结束"
+        },
+        {
+          "condition": "在场6名不同的【卡西米尔】干员",
+          "text": "【卡西米尔】地面干员被击倒时离场并召唤整备区最右侧【卡西米尔】干员加入战斗（不改变当前盟约的激活状态）；【卡西米尔】干员开启技能或部署后30秒内攻击时附带攻击力65%的真实伤害"
+        }
+      ],
+      "blackboardParams": [
+        {
+          "key": "atk_when_born",
+          "value": 0.2
+        },
+        {
+          "key": "base_max_atk_when_born",
+          "value": 0.5
+        },
+        {
+          "key": "max_atk_when_born_per_stack",
+          "value": 0.01
+        },
+        {
+          "key": "power_bond_char_cnt",
+          "value": 6.0
+        },
+        {
+          "key": "ex_damage_duration",
+          "value": 30.0
+        },
+        {
+          "key": "ex_atk_scale_base",
+          "value": 0.65
+        },
+        {
+          "key": "ex_atk_scale_per_stack",
+          "value": 0.0
+        },
+        {
+          "key": "ex_atk_scale_max",
+          "value": 20.0
+        }
+      ]
+    },
+    {
+      "id": "ursusShip",
+      "name": "乌萨斯",
+      "kind": "core",
+      "icon": "./assets/covenants/ursusShip.png",
+      "minimumCount": 3,
+      "maximumCount": null,
+      "thresholds": [
+        3,
+        6
+      ],
+      "stackMilestones": [],
+      "benchActive": false,
+      "coreActivationBonus": 0,
+      "requiresElite": false,
+      "powerIdList": [
+        "ursus",
+        "student"
+      ],
+      "officialDesc": "【乌萨斯】干员攻击力和生命值提升（受层数影响），【乌萨斯】干员击倒其他单位时为【乌萨斯】叠加2层临时层数\n<在场6名不同【乌萨斯】干员>【乌萨斯】干员所受伤害的一定比例（受层数影响）转化为持续10秒的生命流失，当伤害来源被击倒时不再流失生命；阻挡敌人期间，敌人每秒受到该干员攻击力一定比例的法术伤害（受层数影响）；【乌萨斯】干员击倒其他单位时叠加的临时层数提升至4层",
+      "effects": [
+        {
+          "condition": "",
+          "text": "【乌萨斯】干员攻击力+(35+0.75×层数)%，生命值+(10+0.3×层数)%，【乌萨斯】干员击倒其他单位时为【乌萨斯】叠加2层临时层数"
+        },
+        {
+          "condition": "在场6名不同的【乌萨斯】干员",
+          "text": "【乌萨斯】干员受到伤害的(15+0.05×层数)%转化为10秒的生命流失，当伤害来源被击倒时不再流失生命；阻挡敌人期间，敌人每秒受到相当于攻击力(50+0.25×层数)%的法术伤害；【乌萨斯】干员击倒其他单位时叠加的临时层数提升至4层"
+        }
+      ],
+      "blackboardParams": [
+        {
+          "key": "atk_base",
+          "value": 0.35
+        },
+        {
+          "key": "atk_per_stack",
+          "value": 0.0075
+        },
+        {
+          "key": "hp_base",
+          "value": 0.1
+        },
+        {
+          "key": "hp_per_stack",
+          "value": 0.003
+        },
+        {
+          "key": "power_bond_char_cnt",
+          "value": 6.0
+        },
+        {
+          "key": "temp_bond_stack_cnt",
+          "value": 2.0
+        },
+        {
+          "key": "temp_bond_stack_cnt[power]",
+          "value": 4.0
+        },
+        {
+          "key": "atk_scale_per_stack",
+          "value": 0.0025
+        },
+        {
+          "key": "atk_scale_base",
+          "value": 0.5
+        },
+        {
+          "key": "damage_one_minus_base",
+          "value": 0.15
+        },
+        {
+          "key": "damage_one_minus_per_stack",
+          "value": 0.0005
+        },
+        {
+          "key": "damage_one_minus_max",
+          "value": 1.0
+        },
+        {
+          "key": "bleed_duration",
+          "value": 10.0
+        }
+      ]
+    },
+    {
+      "id": "iberiaShip",
+      "name": "伊比利亚",
+      "kind": "core",
+      "icon": "./assets/covenants/iberiaShip.png",
+      "minimumCount": 3,
+      "maximumCount": null,
+      "thresholds": [
+        3,
+        6
+      ],
+      "stackMilestones": [],
+      "benchActive": false,
+      "coreActivationBonus": 0,
+      "requiresElite": false,
+      "powerIdList": [
+        "iberia"
+      ],
+      "officialDesc": "【伊比利亚】干员或炼金单元每次造成伤害时，使目标每秒受到该单位攻击力一定比例的持续法术伤害（受层数影响），至多叠加10次，持续10秒\n<在场6名不同【伊比利亚】干员>【伊比利亚】干员或炼金单元造成伤害时附带的持续法术伤害提升至2倍，并使目标移动速度-4%（至多-80%），持续10秒；【伊比利亚】干员或炼金单元每次造成伤害时，有一定概率使该次伤害弹射至周围一定范围内的敌人，造成300%攻击力的法术伤害",
+      "effects": [
+        {
+          "condition": "",
+          "text": "【伊比利亚】干员或炼金单元每次造成伤害时，使目标每秒受到(11+0.06×层数)%攻击力（至多叠加10次）的持续法术伤害，持续10秒"
+        },
+        {
+          "condition": "在场6名不同的【伊比利亚】干员",
+          "text": "【伊比利亚】干员或炼金单元造成伤害时附带的持续法术伤害提升至2倍，并使目标移动速度-4%（至多-80%），持续10秒；【伊比利亚】干员或炼金单元每次造成伤害时有20%概率弹射到周围一定范围内的敌人造成300%攻击力的法术伤害"
+        }
+      ],
+      "blackboardParams": [
+        {
+          "key": "dot_duration",
+          "value": 10.0
+        },
+        {
+          "key": "dot_atk_scale_base",
+          "value": 0.11
+        },
+        {
+          "key": "dot_atk_scale_per_stack",
+          "value": 0.0006
+        },
+        {
+          "key": "power_bond_char_cnt",
+          "value": 6.0
+        },
+        {
+          "key": "prob_base",
+          "value": 0.2
+        },
+        {
+          "key": "prob_per_stack",
+          "value": 0.0
+        },
+        {
+          "key": "act3autochess_bond_eff_iberia[enemy][speed].speed_duration",
+          "value": 10.0
+        },
+        {
+          "key": "act3autochess_bond_eff_iberia[enemy][speed].move_speed",
+          "value": -0.04
+        },
+        {
+          "key": "act3autochess_bond_eff_iberia[enemy][speed].max_stack_cnt",
+          "value": 20.0
+        },
+        {
+          "key": "range_radius",
+          "value": 1.7
+        },
+        {
+          "key": "atk_scale",
+          "value": 3.0
+        }
+      ]
+    },
+    {
+      "id": "lethaniaShip",
+      "name": "莱塔尼亚",
+      "kind": "core",
+      "icon": "./assets/covenants/lethaniaShip.png",
+      "minimumCount": 3,
+      "maximumCount": null,
+      "thresholds": [
+        3,
+        6
+      ],
+      "stackMilestones": [],
+      "benchActive": false,
+      "coreActivationBonus": 0,
+      "requiresElite": false,
+      "powerIdList": [
+        "leithanien"
+      ],
+      "officialDesc": "【莱塔尼亚】干员和召唤物攻击力提升（受层数影响），场上敌方单位被击倒时在附近召唤“一个小节”（场上最多存在10个）\n<在场6名不同【莱塔尼亚】干员>召唤“一个小节”时有一定概率（受层数影响）改为召唤“一个乐部”，在场时使【莱塔尼亚】干员攻击速度提升，场上【莱塔尼亚】召唤物上限提升至20个；场上我方干员被击倒时会额外召唤“一个小节”",
+      "effects": [
+        {
+          "condition": "",
+          "text": "【莱塔尼亚】干员和召唤物攻击力+(30+1×层数)%，场上敌人被击倒时在附近召唤“一个小节”（场上最多存在10个）"
+        },
+        {
+          "condition": "在场6名不同的【莱塔尼亚】干员",
+          "text": "召唤“一个小节”时(30+0.1×层数)%概率改为召唤“一个乐部”，在场时使【莱塔尼亚】干员攻速+20；场上【莱塔尼亚】召唤物上限提升至20；场上我方干员被击倒时会额外召唤“一个小节”"
+        }
+      ],
+      "blackboardParams": [
+        {
+          "key": "atk_per_stack",
+          "value": 0.01
+        },
+        {
+          "key": "atk_base",
+          "value": 0.3
+        },
+        {
+          "key": "power_bond_char_cnt",
+          "value": 6.0
+        },
+        {
+          "key": "summon_cnt_max_1",
+          "value": 10.0
+        },
+        {
+          "key": "summon_cnt_max_2",
+          "value": 20.0
+        },
+        {
+          "key": "summon_prob_base",
+          "value": 1.0
+        },
+        {
+          "key": "summon_prob_per_stack",
+          "value": 0.0
+        },
+        {
+          "key": "summon_prob_max",
+          "value": 1.0
+        },
+        {
+          "key": "big_prob_base",
+          "value": 0.3
+        },
+        {
+          "key": "big_prob_per_stack",
+          "value": 0.001
+        },
+        {
+          "key": "big_prob_max",
+          "value": 1.0
+        },
+        {
+          "key": "act3autochess_bond_eff_lethania[enemy].atk_per_stack",
+          "value": 0.01
+        },
+        {
+          "key": "act3autochess_bond_eff_lethania[enemy].atk_base",
+          "value": 0.3
+        },
+        {
+          "key": "act3autochess_bond_eff_lethania[enemy].power_bond_char_cnt",
+          "value": 6.0
+        },
+        {
+          "key": "act3autochess_bond_eff_lethania[enemy].summon_cnt_max_1",
+          "value": 10.0
+        },
+        {
+          "key": "act3autochess_bond_eff_lethania[enemy].summon_cnt_max_2",
+          "value": 20.0
+        },
+        {
+          "key": "act3autochess_bond_eff_lethania[enemy].summon_prob_base",
+          "value": 1.0
+        },
+        {
+          "key": "act3autochess_bond_eff_lethania[enemy].summon_prob_per_stack",
+          "value": 0.0
+        },
+        {
+          "key": "act3autochess_bond_eff_lethania[enemy].summon_prob_max",
+          "value": 1.0
+        },
+        {
+          "key": "act3autochess_bond_eff_lethania[enemy].big_prob_base",
+          "value": 0.3
+        },
+        {
+          "key": "act3autochess_bond_eff_lethania[enemy].big_prob_per_stack",
+          "value": 0.001
+        },
+        {
+          "key": "act3autochess_bond_eff_lethania[enemy].big_prob_max",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": "preciShip",
+      "name": "精准",
+      "kind": "additional",
+      "icon": "./assets/covenants/preciShip.png",
+      "minimumCount": 2,
+      "maximumCount": null,
+      "thresholds": [
+        2,
+        3
+      ],
+      "stackMilestones": [],
+      "benchActive": false,
+      "coreActivationBonus": 0,
+      "requiresElite": false,
+      "powerIdList": [],
+      "officialDesc": "【精准】干员攻击力提升（受层数影响）\n<在场3名不同【精准】干员>生效范围变为【精准】干员和所有远程干员，且攻击无视一定的防御力和法术抗性",
+      "effects": [
+        {
+          "condition": "",
+          "text": "【精准】干员攻击力+(10+1.2×层数)%"
+        },
+        {
+          "condition": "在场3名不同【精准】干员",
+          "text": "生效范围变为【精准】干员和所有远程干员，且攻击无视30%防御力和法术抗性"
+        }
+      ],
+      "blackboardParams": [
+        {
+          "key": "base_atk",
+          "value": 0.1
+        },
+        {
+          "key": "atk_per_stack",
+          "value": 0.012
+        },
+        {
+          "key": "power_def_penetrate",
+          "value": 0.3
+        },
+        {
+          "key": "power_magic_resist_penetrate",
+          "value": 0.3
+        },
+        {
+          "key": "power_bond_char_cnt",
+          "value": 3.0
+        }
+      ]
+    },
+    {
+      "id": "swiftShip",
+      "name": "迅捷",
+      "kind": "additional",
+      "icon": "./assets/covenants/swiftShip.png",
+      "minimumCount": 2,
+      "maximumCount": null,
+      "thresholds": [
+        2
+      ],
+      "stackMilestones": [
+        40
+      ],
+      "benchActive": false,
+      "coreActivationBonus": 0,
+      "requiresElite": false,
+      "powerIdList": [],
+      "officialDesc": "【迅捷】干员技能结束时有概率（受层数影响）立刻回复12点技力\n<达到40层>所有干员技能结束时有等概率额外回复15点技力",
+      "effects": [
+        {
+          "condition": "",
+          "text": "【迅捷】干员技能结束时有(20+0.35×层数)%概率立刻回复12点技力"
+        },
+        {
+          "condition": "达到40层",
+          "text": "所有干员技能结束时有等概率额外回复15点技力"
+        }
+      ],
+      "blackboardParams": [
+        {
+          "key": "base_prob",
+          "value": 0.2
+        },
+        {
+          "key": "prob_per_stack",
+          "value": 0.0035
+        },
+        {
+          "key": "power_bond_stack_cnt",
+          "value": 40.0
+        },
+        {
+          "key": "normal_sp",
+          "value": 12.0
+        },
+        {
+          "key": "power_sp",
+          "value": 15.0
+        }
+      ]
+    },
+    {
+      "id": "skillfulShip",
+      "name": "灵巧",
+      "kind": "additional",
+      "icon": "./assets/covenants/skillfulShip.png",
+      "minimumCount": 2,
+      "maximumCount": null,
+      "thresholds": [
+        2
+      ],
+      "stackMilestones": [
+        40
+      ],
+      "benchActive": false,
+      "coreActivationBonus": 0,
+      "requiresElite": false,
+      "powerIdList": [],
+      "officialDesc": "【灵巧】干员及周围4格干员攻击速度提升（受层数影响）\n<达到40层>生效范围变为【灵巧】干员周围8格",
+      "effects": [
+        {
+          "condition": "",
+          "text": "【灵巧】干员及周围4格的干员攻击速度+(10+1×层数)"
+        },
+        {
+          "condition": "达到40层",
+          "text": "生效范围变为【灵巧】干员周围8格"
+        }
+      ],
+      "blackboardParams": [
+        {
+          "key": "base_attack_speed",
+          "value": 10.0
+        },
+        {
+          "key": "attack_speed_per_stack",
+          "value": 1.0
+        },
+        {
+          "key": "power_bond_stack_cnt",
+          "value": 40.0
+        }
+      ]
+    },
+    {
+      "id": "steadShip",
+      "name": "坚守",
+      "kind": "additional",
+      "icon": "./assets/covenants/steadShip.png",
+      "minimumCount": 2,
+      "maximumCount": null,
+      "thresholds": [
+        2,
+        3
+      ],
+      "stackMilestones": [],
+      "benchActive": false,
+      "coreActivationBonus": 0,
+      "requiresElite": false,
+      "powerIdList": [],
+      "officialDesc": "所有干员生命值提升（受层数影响）\n<在场3名不同【坚守】干员>场上非【坚守】干员受到伤害时，所受伤害的40%由所有【坚守】干员平均承担。【坚守】干员受到伤害时，伤害来源将受到一定法术伤害（受层数影响，每0.2秒至多触发1次）和持续5秒的40%脆弱效果",
+      "effects": [
+        {
+          "condition": "",
+          "text": "所有干员生命值+(25+1.2×层数)%"
+        },
+        {
+          "condition": "在场3名不同【坚守】干员",
+          "text": "场上非【坚守】干员受到伤害时，所受伤害的40%由【坚守】干员平均承担；【坚守】干员受到伤害时，伤害来源受到(850+10×层数)点法术伤害（每0.2秒至多触发1次）和持续5秒的40%的脆弱效果"
+        }
+      ],
+      "blackboardParams": [
+        {
+          "key": "base_max_hp",
+          "value": 0.25
+        },
+        {
+          "key": "max_hp_per_stack",
+          "value": 0.012
+        },
+        {
+          "key": "damage_resistance",
+          "value": 0.4
+        },
+        {
+          "key": "power_bond_char_cnt",
+          "value": 3.0
+        },
+        {
+          "key": "cd_duration",
+          "value": 0.2
+        },
+        {
+          "key": "weak[limit]",
+          "value": 5.0
+        },
+        {
+          "key": "damage_scale",
+          "value": 1.4
+        },
+        {
+          "key": "base_damage_value",
+          "value": 850.0
+        },
+        {
+          "key": "damage_value_per_stack",
+          "value": 10.0
+        }
+      ]
+    },
+    {
+      "id": "deputShip",
+      "name": "助力",
+      "kind": "additional",
+      "icon": "./assets/covenants/deputShip.png",
+      "minimumCount": 2,
+      "maximumCount": null,
+      "thresholds": [
+        2,
+        3
+      ],
+      "stackMilestones": [],
+      "benchActive": false,
+      "coreActivationBonus": 0,
+      "requiresElite": false,
+      "powerIdList": [],
+      "officialDesc": "所有干员防御力提升（受层数影响），再部署时间减少\n休整期结束时，使当前所有已激活盟约层数+2\n<在场3名不同【助力】干员>改为层数+4",
+      "effects": [
+        {
+          "condition": "",
+          "text": "所有干员防御力+(15+1.2×层数)%，再部署时间-30%"
+        },
+        {
+          "condition": "",
+          "text": "休整期结束时，使当前所有已激活的盟约层数+2"
+        },
+        {
+          "condition": "在场3名不同【助力】干员",
+          "text": "改为层数+4"
+        }
+      ],
+      "blackboardParams": [
+        {
+          "key": "base_def",
+          "value": 0.15
+        },
+        {
+          "key": "def_per_stack",
+          "value": 0.012
+        },
+        {
+          "key": "respawn_time",
+          "value": -0.3
+        },
+        {
+          "key": "layer",
+          "value": 2.0
+        },
+        {
+          "key": "count",
+          "value": 3.0
+        },
+        {
+          "key": "more_layer",
+          "value": 4.0
+        }
+      ]
+    },
+    {
+      "id": "visiShip",
+      "name": "远见",
+      "kind": "additional",
+      "icon": "./assets/covenants/visiShip.png",
+      "minimumCount": 2,
+      "maximumCount": null,
+      "thresholds": [
+        2
+      ],
+      "stackMilestones": [
+        80,
+        150
+      ],
+      "benchActive": true,
+      "coreActivationBonus": 0,
+      "requiresElite": false,
+      "powerIdList": [],
+      "officialDesc": "<每叠加10层>获得一次2资金\n<首次达到80层>所有【远见】干员购买价格永久-1资金\n<首次达到150层>所有【远见】干员购买价格额外永久-1资金\n（整备区的【远见】干员也可用于激活盟约）",
+      "effects": [
+        {
+          "condition": "每叠加10层",
+          "text": "获得一次2资金"
+        },
+        {
+          "condition": "首次到达80层",
+          "text": "所有【远见】干员购买价格永久-1资金"
+        },
+        {
+          "condition": "首次到达150层",
+          "text": "所有【远见】干员购买价格额外永久-1资金"
+        },
+        {
+          "condition": "",
+          "text": "整备区的【远见】干员也可用于激活盟约"
+        }
+      ],
+      "blackboardParams": [
+        {
+          "key": "layer",
+          "value": 10.0
+        },
+        {
+          "key": "count",
+          "value": 2.0
+        },
+        {
+          "key": "discount",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": "miraShip",
+      "name": "奇迹",
+      "kind": "additional",
+      "icon": "./assets/covenants/miraShip.png",
+      "minimumCount": 2,
+      "maximumCount": null,
+      "thresholds": [
+        2
+      ],
+      "stackMilestones": [
+        100
+      ],
+      "benchActive": true,
+      "coreActivationBonus": 0,
+      "requiresElite": false,
+      "powerIdList": [],
+      "officialDesc": "刷新调度中心时，有概率使下次刷新不消耗资金（受层数影响）\n<首次达到100层>调度中心刷新时至少出现一名等同于当前调度中心等级的干员\n（整备区的【奇迹】干员也可用于激活盟约）",
+      "effects": [
+        {
+          "condition": "",
+          "text": "刷新调度中心时，有(18+0.25×层数)%概率使下次刷新不消耗资金"
+        },
+        {
+          "condition": "首次到达100层",
+          "text": "调度中心刷新时至少出现一名等同于当前调度中心等级的干员"
+        },
+        {
+          "condition": "",
+          "text": "整备区的【奇迹】干员也可用于激活盟约"
+        }
+      ],
+      "blackboardParams": [
+        {
+          "key": "probk",
+          "value": 0.25
+        },
+        {
+          "key": "prob",
+          "value": 0.0025
+        },
+        {
+          "key": "baseprob",
+          "value": 0.18
+        },
+        {
+          "key": "layer",
+          "value": 100.0
+        }
+      ]
+    },
+    {
+      "id": "investShip",
+      "name": "投资人",
+      "kind": "additional",
+      "icon": "./assets/covenants/investShip.png",
+      "minimumCount": 3,
+      "maximumCount": null,
+      "thresholds": [
+        3
+      ],
+      "stackMilestones": [
+        100
+      ],
+      "benchActive": true,
+      "coreActivationBonus": 0,
+      "requiresElite": false,
+      "powerIdList": [],
+      "officialDesc": "干员的“获得时”类特质每次触发2次\n<达到100层>“获得时”类特质每次触发3次\n（整备区的【投资人】干员也可用于激活盟约）",
+      "effects": [
+        {
+          "condition": "",
+          "text": "干员的“获得时”类特质每次触发2次"
+        },
+        {
+          "condition": "达到100层",
+          "text": "“获得时”类特质每次触发3次"
+        },
+        {
+          "condition": "",
+          "text": "整备区的【投资人】干员也可用于激活盟约"
+        }
+      ],
+      "blackboardParams": [
+        {
+          "key": "layer",
+          "value": 0.0
+        },
+        {
+          "key": "count",
+          "value": 2.0
+        },
+        {
+          "key": "layer",
+          "value": 100.0
+        },
+        {
+          "key": "count",
+          "value": 3.0
+        }
+      ]
+    },
+    {
+      "id": "raidShip",
+      "name": "突袭",
+      "kind": "additional",
+      "icon": "./assets/covenants/raidShip.png",
+      "minimumCount": 2,
+      "maximumCount": null,
+      "thresholds": [
+        2
+      ],
+      "stackMilestones": [
+        50
+      ],
+      "benchActive": false,
+      "coreActivationBonus": 0,
+      "requiresElite": false,
+      "powerIdList": [],
+      "officialDesc": "【突袭】干员10秒内未进行攻击或技能就绪时，若范围内没有敌人，则保留技力立即再部署至一名地面敌人周围，期间攻击力和生命值提升（受层数影响）\n<达到50层>所有干员攻击速度+50",
+      "effects": [
+        {
+          "condition": "",
+          "text": "【突袭】干员10秒内未进行攻击或技能就绪时，若范围内没有敌人，则保留技力立即再部署至一名地面敌人周围，期间攻击力和生命值+(25+1×层数)%"
+        },
+        {
+          "condition": "达到50层",
+          "text": "所有干员攻击速度+50"
+        }
+      ],
+      "blackboardParams": [
+        {
+          "key": "base_attack_speed",
+          "value": 0.0
+        },
+        {
+          "key": "attack_speed_per_stack",
+          "value": 0.0
+        },
+        {
+          "key": "base_atk",
+          "value": 0.25
+        },
+        {
+          "key": "atk_per_stack",
+          "value": 0.01
+        },
+        {
+          "key": "base_max_hp",
+          "value": 0.25
+        },
+        {
+          "key": "max_hp_per_stack",
+          "value": 0.01
+        },
+        {
+          "key": "power_bond_stack_cnt",
+          "value": 50.0
+        },
+        {
+          "key": "power_attack_speed",
+          "value": 50.0
+        },
+        {
+          "key": "no_attack_duration",
+          "value": 10.0
+        }
+      ]
+    },
+    {
+      "id": "indomShip",
+      "name": "不屈",
+      "kind": "additional",
+      "icon": "./assets/covenants/indomShip.png",
+      "minimumCount": 2,
+      "maximumCount": null,
+      "thresholds": [
+        2,
+        3
+      ],
+      "stackMilestones": [],
+      "benchActive": false,
+      "coreActivationBonus": 0,
+      "requiresElite": false,
+      "powerIdList": [],
+      "officialDesc": "地面干员被击倒时，有概率立即重新部署（受层数影响）\n<在场3名不同【不屈】干员>地面干员被击倒时使场上所有干员技力+5",
+      "effects": [
+        {
+          "condition": "",
+          "text": "地面干员被击倒时，有(18+0.4×层数)%概率立刻重新部署"
+        },
+        {
+          "condition": "在场3名不同【不屈】干员",
+          "text": "地面干员被击倒时使场上所有干员技力+5"
+        }
+      ],
+      "blackboardParams": [
+        {
+          "key": "base_prob",
+          "value": 0.18
+        },
+        {
+          "key": "prob_per_stack",
+          "value": 0.004
+        },
+        {
+          "key": "power_bond_stack_cnt",
+          "value": 0.0
+        },
+        {
+          "key": "sp",
+          "value": 5.0
+        },
+        {
+          "key": "power_bond_char_cnt",
+          "value": 3.0
+        }
+      ]
+    },
+    {
+      "id": "maniShip",
+      "name": "调和",
+      "kind": "additional",
+      "icon": "./assets/covenants/maniShip.png",
+      "minimumCount": 1,
+      "maximumCount": null,
+      "thresholds": [
+        1
+      ],
+      "stackMilestones": [],
+      "benchActive": false,
+      "coreActivationBonus": 1,
+      "requiresElite": false,
+      "powerIdList": [],
+      "officialDesc": "激活时使场上核心盟约的激活人数+1，【调和】干员享受已激活的核心盟约的效果",
+      "effects": [
+        {
+          "condition": "",
+          "text": "激活时可以使场上核心盟约的激活人数+1，【调和】干员享受已激活的核心盟约的效果"
+        }
+      ],
+      "blackboardParams": [
+        {
+          "key": "count",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": "emptyShip",
+      "name": "协防干员",
+      "kind": "additional",
+      "icon": "./assets/covenants/emptyShip.png",
+      "minimumCount": 2,
+      "maximumCount": null,
+      "thresholds": [
+        2
+      ],
+      "stackMilestones": [],
+      "benchActive": false,
+      "coreActivationBonus": 0,
+      "requiresElite": false,
+      "powerIdList": [],
+      "officialDesc": "所有干员受到的物理和法术伤害-20%，【协防干员】伤害提升至120%，精锐【协防干员】造成伤害提升至140%",
+      "effects": [
+        {
+          "condition": "",
+          "text": "所有干员受到的物理和法术伤害-20%；【协防干员】伤害提升至120%，精锐【协防干员】造成伤害提升至140%"
+        }
+      ],
+      "blackboardParams": [
+        {
+          "key": "damage_resistance",
+          "value": 0.2
+        },
+        {
+          "key": "damage_scale_normal",
+          "value": 1.2
+        },
+        {
+          "key": "damage_scale_extra",
+          "value": 1.4
+        }
+      ]
+    },
+    {
+      "id": "soloShip",
+      "name": "独行",
+      "kind": "additional",
+      "icon": "./assets/covenants/soloShip.png",
+      "minimumCount": 1,
+      "maximumCount": 1,
+      "thresholds": [
+        1
+      ],
+      "stackMilestones": [],
+      "benchActive": false,
+      "coreActivationBonus": 0,
+      "requiresElite": false,
+      "powerIdList": [],
+      "officialDesc": "<在场1名【独行】干员>【独行】干员攻击力和生命值+60%，初始技力+15（在场2名及以上【独行】干员时失效）",
+      "effects": [
+        {
+          "condition": "在场1名【独行】干员",
+          "text": "【独行】干员攻击力和生命值+60%，初始技力+15（在场2名及以上【独行】干员时失效）"
+        }
+      ],
+      "blackboardParams": [
+        {
+          "key": "atk",
+          "value": 0.6
+        },
+        {
+          "key": "max_hp",
+          "value": 0.6
+        },
+        {
+          "key": "sp",
+          "value": 15.0
+        }
+      ]
+    },
+    {
+      "id": "suntShip",
+      "name": "绝技",
+      "kind": "additional",
+      "icon": "./assets/covenants/suntShip.png",
+      "minimumCount": 2,
+      "maximumCount": null,
+      "thresholds": [
+        2,
+        5
+      ],
+      "stackMilestones": [],
+      "benchActive": false,
+      "coreActivationBonus": 0,
+      "requiresElite": true,
+      "powerIdList": [],
+      "officialDesc": "<在场2名精锐状态的干员>精锐状态的干员攻击力+30%\n<在场5名精锐状态的干员>精锐状态的干员技力消耗-30%\n（所有干员的精锐状态均可激活盟约）",
+      "effects": [
+        {
+          "condition": "在场2名精锐状态的干员",
+          "text": "精锐状态的干员攻击力+30%"
+        },
+        {
+          "condition": "在场5名精锐状态的干员",
+          "text": "精锐状态的干员技力消耗-30%"
+        },
+        {
+          "condition": "",
+          "text": "（所有干员的精锐状态均可激活盟约）"
+        }
+      ],
+      "blackboardParams": [
+        {
+          "key": "power_char_cnt",
+          "value": 2.0
+        },
+        {
+          "key": "ex_char_cnt",
+          "value": 5.0
+        },
+        {
+          "key": "power_atk",
+          "value": 0.3
+        },
+        {
+          "key": "sp_ratio",
+          "value": 0.7
+        }
+      ]
+    },
+    {
+      "id": "docShip",
+      "name": "聚合",
+      "kind": "additional",
+      "icon": "./assets/covenants/docShip.png",
+      "minimumCount": 2,
+      "maximumCount": null,
+      "thresholds": [
+        2,
+        3
+      ],
+      "stackMilestones": [],
+      "benchActive": false,
+      "coreActivationBonus": 0,
+      "requiresElite": false,
+      "powerIdList": [],
+      "officialDesc": "【聚合】干员攻击范围内的我方单位每秒回复相当于该干员一定比例攻击力的生命值和一定比例攻击力的元素损伤（受层数影响）\n<在场3名【聚合】干员>【聚合】干员攻击范围内的所有干员获得一定比例的庇护（受层数影响）",
+      "effects": [
+        {
+          "condition": "",
+          "text": "【聚合】干员攻击范围内的我方单位每秒回复攻击力(16+0.12×层数)%的生命值和攻击力(8+0.06×层数)%的元素损伤"
+        },
+        {
+          "condition": "在场3名【聚合】干员",
+          "text": "【聚合】干员攻击范围内的所有干员获得(15+0.08×层数)%的庇护"
+        }
+      ],
+      "blackboardParams": [
+        {
+          "key": "heal_per_stack",
+          "value": 0.0012
+        },
+        {
+          "key": "heal_base",
+          "value": 0.16
+        },
+        {
+          "key": "power_bond_char_cnt",
+          "value": 3.0
+        },
+        {
+          "key": "damage_res_per_stack",
+          "value": 0.0008
+        },
+        {
+          "key": "damage_res_base",
+          "value": 0.15
+        },
+        {
+          "key": "ep_heal_per_stack",
+          "value": 0.0006
+        },
+        {
+          "key": "ep_heal_base",
+          "value": 0.08
+        }
+      ]
+    },
+    {
+      "id": "arcaneShip",
+      "name": "奥术",
+      "kind": "additional",
+      "icon": "./assets/covenants/arcaneShip.png",
+      "minimumCount": 2,
+      "maximumCount": null,
+      "thresholds": [
+        2,
+        3
+      ],
+      "stackMilestones": [],
+      "benchActive": false,
+      "coreActivationBonus": 0,
+      "requiresElite": false,
+      "powerIdList": [],
+      "officialDesc": "【奥术】干员造成伤害时，额外附加一次一定攻击力的法术伤害（受层数影响）\n<在场3名不同【奥术】干员>场上所有敌人每次受到伤害时法术抗性降低（上限受层数影响）；【奥术】干员攻击范围内敌人的隐匿效果失效",
+      "effects": [
+        {
+          "condition": "",
+          "text": "【奥术】干员造成伤害时额外附加一次(20+0.4×层数)%攻击力的法术伤害"
+        },
+        {
+          "condition": "在场3名不同【奥术】干员",
+          "text": "场上所有敌人每次受到伤害时法术抗性-1（至多(-30-0.05×层数)）；【奥术】干员攻击范围内的敌人隐匿效果失效"
+        }
+      ],
+      "blackboardParams": [
+        {
+          "key": "atk_per_stack",
+          "value": 0.004
+        },
+        {
+          "key": "atk_base",
+          "value": 0.2
+        },
+        {
+          "key": "power_bond_char_cnt",
+          "value": 3.0
+        },
+        {
+          "key": "power_bond_char_cnt",
+          "value": 3.0
+        },
+        {
+          "key": "magic_res_max_per_stack",
+          "value": -0.05
+        },
+        {
+          "key": "magic_res_max_base",
+          "value": -30.0
+        },
+        {
+          "key": "magic_res_add",
+          "value": -1.0
+        },
+        {
+          "key": "magic_res_max_min",
+          "value": -100.0
+        }
+      ]
+    }
+  ],
+  "coreCovenants": [
+    "炎",
+    "萨尔贡",
+    "维多利亚",
+    "谢拉格",
+    "阿戈尔",
+    "叙拉古",
+    "卡西米尔",
+    "乌萨斯",
+    "伊比利亚",
+    "莱塔尼亚"
+  ],
+  "additionalCovenants": [
+    "精准",
+    "迅捷",
+    "灵巧",
+    "坚守",
+    "助力",
+    "远见",
+    "奇迹",
+    "投资人",
+    "突袭",
+    "不屈",
+    "调和",
+    "协防干员",
+    "独行",
+    "绝技",
+    "聚合",
+    "奥术"
+  ],
+  "jobChangeActivators": [
+    "变形同构体"
+  ],
+  "jobChangeEquipment": {
+    "维式重锤": "维多利亚",
+    "坚守盾牌": "坚守",
+    "不屈弹射器": "不屈",
+    "战栗维式重锤": "维多利亚",
+    "萨尔贡浓茶": "萨尔贡",
+    "聚合急救箱": "聚合",
+    "灵巧涡轮手套": "灵巧",
+    "叙拉古正装": "叙拉古",
+    "精准狙击镜": "精准",
+    "炎国短刀": "炎",
+    "迅捷作战粮": "迅捷",
+    "阿戈尔重刃": "阿戈尔",
+    "奥术法阵": "奥术",
+    "坚固维式重锤": "维多利亚",
+    "加速维式重锤": "维多利亚",
+    "突袭手雷": "突袭",
+    "乌萨斯呼吸器": "乌萨斯",
+    "伊比利亚骨刺刀": "伊比利亚",
+    "卡西米尔竞技旗": "卡西米尔",
+    "灼燃维式重锤": "维多利亚",
+    "莱塔尼亚小鼓": "莱塔尼亚",
+    "谢拉格不融冰": "谢拉格",
+    "电流维式重锤": "维多利亚",
+    "终极维式重锤": "维多利亚"
+  },
+  "modePools": {
+    "入门协议": {
+      "coreCovenants": [
+        "炎",
+        "萨尔贡",
+        "维多利亚",
+        "谢拉格",
+        "阿戈尔",
+        "叙拉古",
+        "卡西米尔"
+      ],
+      "additionalCovenants": [
+        "精准",
+        "迅捷",
+        "灵巧",
+        "坚守",
+        "远见",
+        "协防干员",
+        "独行",
+        "绝技",
+        "奥术",
+        "助力",
+        "奇迹",
+        "投资人",
+        "突袭",
+        "不屈",
+        "调和"
+      ]
+    },
+    "极速模拟": {
+      "coreCovenants": [
+        "炎",
+        "萨尔贡",
+        "维多利亚",
+        "谢拉格",
+        "叙拉古",
+        "乌萨斯",
+        "伊比利亚",
+        "莱塔尼亚"
+      ],
+      "additionalCovenants": [
+        "精准",
+        "迅捷",
+        "坚守",
+        "助力",
+        "远见",
+        "不屈",
+        "调和",
+        "协防干员",
+        "聚合",
+        "奥术"
+      ]
+    },
+    "规程等级1": {
+      "coreCovenants": [
+        "炎",
+        "萨尔贡",
+        "维多利亚",
+        "谢拉格",
+        "叙拉古",
+        "乌萨斯",
+        "伊比利亚",
+        "莱塔尼亚"
+      ],
+      "additionalCovenants": [
+        "精准",
+        "迅捷",
+        "坚守",
+        "助力",
+        "远见",
+        "不屈",
+        "调和",
+        "协防干员",
+        "聚合",
+        "奥术"
+      ]
+    },
+    "规程等级2": {
+      "coreCovenants": [
+        "炎",
+        "萨尔贡",
+        "维多利亚",
+        "谢拉格",
+        "叙拉古",
+        "乌萨斯",
+        "伊比利亚",
+        "莱塔尼亚"
+      ],
+      "additionalCovenants": [
+        "精准",
+        "迅捷",
+        "坚守",
+        "助力",
+        "远见",
+        "不屈",
+        "调和",
+        "协防干员",
+        "聚合",
+        "奥术"
+      ]
+    },
+    "规程等级3": {
+      "coreCovenants": [
+        "炎",
+        "萨尔贡",
+        "维多利亚",
+        "谢拉格",
+        "叙拉古",
+        "乌萨斯",
+        "伊比利亚",
+        "莱塔尼亚"
+      ],
+      "additionalCovenants": [
+        "精准",
+        "迅捷",
+        "坚守",
+        "助力",
+        "远见",
+        "不屈",
+        "调和",
+        "协防干员",
+        "聚合",
+        "奥术"
+      ]
+    },
+    "规程等级4": {
+      "coreCovenants": [
+        "炎",
+        "萨尔贡",
+        "维多利亚",
+        "谢拉格",
+        "叙拉古",
+        "乌萨斯",
+        "伊比利亚",
+        "莱塔尼亚"
+      ],
+      "additionalCovenants": [
+        "精准",
+        "迅捷",
+        "坚守",
+        "助力",
+        "远见",
+        "不屈",
+        "调和",
+        "协防干员",
+        "聚合",
+        "奥术"
+      ]
+    },
+    "规程等级5": {
+      "coreCovenants": [
+        "炎",
+        "萨尔贡",
+        "维多利亚",
+        "谢拉格",
+        "阿戈尔",
+        "叙拉古",
+        "卡西米尔",
+        "乌萨斯",
+        "伊比利亚",
+        "莱塔尼亚"
+      ],
+      "additionalCovenants": [
+        "精准",
+        "迅捷",
+        "灵巧",
+        "坚守",
+        "助力",
+        "远见",
+        "奇迹",
+        "投资人",
+        "突袭",
+        "不屈",
+        "调和",
+        "协防干员",
+        "独行",
+        "绝技",
+        "聚合",
+        "奥术"
+      ]
+    },
+    "规程等级6": {
+      "coreCovenants": [
+        "炎",
+        "萨尔贡",
+        "维多利亚",
+        "谢拉格",
+        "阿戈尔",
+        "叙拉古",
+        "卡西米尔",
+        "乌萨斯",
+        "伊比利亚",
+        "莱塔尼亚"
+      ],
+      "additionalCovenants": [
+        "精准",
+        "迅捷",
+        "灵巧",
+        "坚守",
+        "助力",
+        "远见",
+        "奇迹",
+        "投资人",
+        "突袭",
+        "不屈",
+        "调和",
+        "协防干员",
+        "独行",
+        "绝技",
+        "聚合",
+        "奥术"
+      ]
+    },
+    "规程等级7": {
+      "coreCovenants": [
+        "炎",
+        "萨尔贡",
+        "维多利亚",
+        "谢拉格",
+        "阿戈尔",
+        "叙拉古",
+        "卡西米尔",
+        "乌萨斯",
+        "伊比利亚",
+        "莱塔尼亚"
+      ],
+      "additionalCovenants": [
+        "精准",
+        "迅捷",
+        "灵巧",
+        "坚守",
+        "助力",
+        "远见",
+        "奇迹",
+        "投资人",
+        "突袭",
+        "不屈",
+        "调和",
+        "协防干员",
+        "独行",
+        "绝技",
+        "聚合",
+        "奥术"
+      ]
+    },
+    "规程等级8": {
+      "coreCovenants": [
+        "炎",
+        "萨尔贡",
+        "维多利亚",
+        "谢拉格",
+        "阿戈尔",
+        "叙拉古",
+        "卡西米尔",
+        "乌萨斯",
+        "伊比利亚",
+        "莱塔尼亚"
+      ],
+      "additionalCovenants": [
+        "精准",
+        "迅捷",
+        "灵巧",
+        "坚守",
+        "助力",
+        "远见",
+        "奇迹",
+        "投资人",
+        "突袭",
+        "不屈",
+        "调和",
+        "协防干员",
+        "独行",
+        "绝技",
+        "聚合",
+        "奥术"
+      ]
+    },
+    "规程等级9": {
+      "coreCovenants": [
+        "炎",
+        "萨尔贡",
+        "维多利亚",
+        "谢拉格",
+        "阿戈尔",
+        "叙拉古",
+        "卡西米尔",
+        "乌萨斯",
+        "伊比利亚",
+        "莱塔尼亚"
+      ],
+      "additionalCovenants": [
+        "精准",
+        "迅捷",
+        "灵巧",
+        "坚守",
+        "助力",
+        "远见",
+        "奇迹",
+        "投资人",
+        "突袭",
+        "不屈",
+        "调和",
+        "协防干员",
+        "独行",
+        "绝技",
+        "聚合",
+        "奥术"
+      ]
+    },
+    "规程等级10": {
+      "coreCovenants": [
+        "炎",
+        "萨尔贡",
+        "维多利亚",
+        "谢拉格",
+        "阿戈尔",
+        "叙拉古",
+        "卡西米尔",
+        "乌萨斯",
+        "伊比利亚",
+        "莱塔尼亚"
+      ],
+      "additionalCovenants": [
+        "精准",
+        "迅捷",
+        "灵巧",
+        "坚守",
+        "助力",
+        "远见",
+        "奇迹",
+        "投资人",
+        "突袭",
+        "不屈",
+        "调和",
+        "协防干员",
+        "独行",
+        "绝技",
+        "聚合",
+        "奥术"
+      ]
+    },
+    "规程等级11": {
+      "coreCovenants": [
+        "炎",
+        "萨尔贡",
+        "维多利亚",
+        "谢拉格",
+        "阿戈尔",
+        "叙拉古",
+        "卡西米尔",
+        "乌萨斯",
+        "伊比利亚",
+        "莱塔尼亚"
+      ],
+      "additionalCovenants": [
+        "精准",
+        "迅捷",
+        "灵巧",
+        "坚守",
+        "助力",
+        "远见",
+        "奇迹",
+        "投资人",
+        "突袭",
+        "不屈",
+        "调和",
+        "协防干员",
+        "独行",
+        "绝技",
+        "聚合",
+        "奥术"
+      ]
+    },
+    "规程等级12": {
+      "coreCovenants": [
+        "炎",
+        "萨尔贡",
+        "维多利亚",
+        "谢拉格",
+        "阿戈尔",
+        "叙拉古",
+        "卡西米尔",
+        "乌萨斯",
+        "伊比利亚",
+        "莱塔尼亚"
+      ],
+      "additionalCovenants": [
+        "精准",
+        "迅捷",
+        "灵巧",
+        "坚守",
+        "助力",
+        "远见",
+        "奇迹",
+        "投资人",
+        "突袭",
+        "不屈",
+        "调和",
+        "协防干员",
+        "独行",
+        "绝技",
+        "聚合",
+        "奥术"
+      ]
+    },
+    "规程等级13": {
+      "coreCovenants": [
+        "炎",
+        "萨尔贡",
+        "维多利亚",
+        "谢拉格",
+        "阿戈尔",
+        "叙拉古",
+        "卡西米尔",
+        "乌萨斯",
+        "伊比利亚",
+        "莱塔尼亚"
+      ],
+      "additionalCovenants": [
+        "精准",
+        "迅捷",
+        "灵巧",
+        "坚守",
+        "助力",
+        "远见",
+        "奇迹",
+        "投资人",
+        "突袭",
+        "不屈",
+        "调和",
+        "协防干员",
+        "独行",
+        "绝技",
+        "聚合",
+        "奥术"
+      ]
+    },
+    "规程等级14": {
+      "coreCovenants": [
+        "炎",
+        "萨尔贡",
+        "维多利亚",
+        "谢拉格",
+        "阿戈尔",
+        "叙拉古",
+        "卡西米尔",
+        "乌萨斯",
+        "伊比利亚",
+        "莱塔尼亚"
+      ],
+      "additionalCovenants": [
+        "精准",
+        "迅捷",
+        "灵巧",
+        "坚守",
+        "助力",
+        "远见",
+        "奇迹",
+        "投资人",
+        "突袭",
+        "不屈",
+        "调和",
+        "协防干员",
+        "独行",
+        "绝技",
+        "聚合",
+        "奥术"
+      ]
+    },
+    "规程等级15": {
+      "coreCovenants": [
+        "炎",
+        "萨尔贡",
+        "维多利亚",
+        "谢拉格",
+        "阿戈尔",
+        "叙拉古",
+        "卡西米尔",
+        "乌萨斯",
+        "伊比利亚",
+        "莱塔尼亚"
+      ],
+      "additionalCovenants": [
+        "精准",
+        "迅捷",
+        "灵巧",
+        "坚守",
+        "助力",
+        "远见",
+        "奇迹",
+        "投资人",
+        "突袭",
+        "不屈",
+        "调和",
+        "协防干员",
+        "独行",
+        "绝技",
+        "聚合",
+        "奥术"
+      ]
+    },
+    "规程等级16": {
+      "coreCovenants": [
+        "炎",
+        "萨尔贡",
+        "维多利亚",
+        "谢拉格",
+        "阿戈尔",
+        "叙拉古",
+        "卡西米尔",
+        "乌萨斯",
+        "伊比利亚",
+        "莱塔尼亚"
+      ],
+      "additionalCovenants": [
+        "精准",
+        "迅捷",
+        "灵巧",
+        "坚守",
+        "助力",
+        "远见",
+        "奇迹",
+        "投资人",
+        "突袭",
+        "不屈",
+        "调和",
+        "协防干员",
+        "独行",
+        "绝技",
+        "聚合",
+        "奥术"
+      ]
+    },
+    "规程等级17": {
+      "coreCovenants": [
+        "炎",
+        "萨尔贡",
+        "维多利亚",
+        "谢拉格",
+        "阿戈尔",
+        "叙拉古",
+        "卡西米尔",
+        "乌萨斯",
+        "伊比利亚",
+        "莱塔尼亚"
+      ],
+      "additionalCovenants": [
+        "精准",
+        "迅捷",
+        "灵巧",
+        "坚守",
+        "助力",
+        "远见",
+        "奇迹",
+        "投资人",
+        "突袭",
+        "不屈",
+        "调和",
+        "协防干员",
+        "独行",
+        "绝技",
+        "聚合",
+        "奥术"
+      ]
+    },
+    "规程等级18": {
+      "coreCovenants": [
+        "炎",
+        "萨尔贡",
+        "维多利亚",
+        "谢拉格",
+        "阿戈尔",
+        "叙拉古",
+        "卡西米尔",
+        "乌萨斯",
+        "伊比利亚",
+        "莱塔尼亚"
+      ],
+      "additionalCovenants": [
+        "精准",
+        "迅捷",
+        "灵巧",
+        "坚守",
+        "助力",
+        "远见",
+        "奇迹",
+        "投资人",
+        "突袭",
+        "不屈",
+        "调和",
+        "协防干员",
+        "独行",
+        "绝技",
+        "聚合",
+        "奥术"
+      ]
+    },
+    "规程等级19": {
+      "coreCovenants": [
+        "炎",
+        "萨尔贡",
+        "维多利亚",
+        "谢拉格",
+        "阿戈尔",
+        "叙拉古",
+        "卡西米尔",
+        "乌萨斯",
+        "伊比利亚",
+        "莱塔尼亚"
+      ],
+      "additionalCovenants": [
+        "精准",
+        "迅捷",
+        "灵巧",
+        "坚守",
+        "助力",
+        "远见",
+        "奇迹",
+        "投资人",
+        "突袭",
+        "不屈",
+        "调和",
+        "协防干员",
+        "独行",
+        "绝技",
+        "聚合",
+        "奥术"
+      ]
+    },
+    "规程等级20": {
+      "coreCovenants": [
+        "炎",
+        "萨尔贡",
+        "维多利亚",
+        "谢拉格",
+        "阿戈尔",
+        "叙拉古",
+        "卡西米尔",
+        "乌萨斯",
+        "伊比利亚",
+        "莱塔尼亚"
+      ],
+      "additionalCovenants": [
+        "精准",
+        "迅捷",
+        "灵巧",
+        "坚守",
+        "助力",
+        "远见",
+        "奇迹",
+        "投资人",
+        "突袭",
+        "不屈",
+        "调和",
+        "协防干员",
+        "独行",
+        "绝技",
+        "聚合",
+        "奥术"
+      ]
+    },
+    "标准模拟": {
+      "coreCovenants": [
+        "炎",
+        "萨尔贡",
+        "维多利亚",
+        "谢拉格",
+        "叙拉古",
+        "乌萨斯",
+        "伊比利亚",
+        "莱塔尼亚"
+      ],
+      "additionalCovenants": [
+        "精准",
+        "迅捷",
+        "坚守",
+        "助力",
+        "远见",
+        "不屈",
+        "调和",
+        "协防干员",
+        "聚合",
+        "奥术"
+      ]
+    },
+    "险境模拟": {
+      "coreCovenants": [
+        "炎",
+        "萨尔贡",
+        "维多利亚",
+        "谢拉格",
+        "阿戈尔",
+        "叙拉古",
+        "卡西米尔",
+        "乌萨斯",
+        "伊比利亚",
+        "莱塔尼亚"
+      ],
+      "additionalCovenants": [
+        "精准",
+        "迅捷",
+        "灵巧",
+        "坚守",
+        "助力",
+        "远见",
+        "奇迹",
+        "投资人",
+        "突袭",
+        "不屈",
+        "调和",
+        "协防干员",
+        "独行",
+        "绝技",
+        "聚合",
+        "奥术"
+      ]
+    },
+    "绝境模拟": {
+      "coreCovenants": [
+        "炎",
+        "萨尔贡",
+        "维多利亚",
+        "谢拉格",
+        "阿戈尔",
+        "叙拉古",
+        "卡西米尔",
+        "乌萨斯",
+        "伊比利亚",
+        "莱塔尼亚"
+      ],
+      "additionalCovenants": [
+        "精准",
+        "迅捷",
+        "灵巧",
+        "坚守",
+        "助力",
+        "远见",
+        "奇迹",
+        "投资人",
+        "突袭",
+        "不屈",
+        "调和",
+        "协防干员",
+        "独行",
+        "绝技",
+        "聚合",
+        "奥术"
+      ]
+    },
+    "终极模拟": {
+      "coreCovenants": [
+        "炎",
+        "萨尔贡",
+        "维多利亚",
+        "谢拉格",
+        "阿戈尔",
+        "叙拉古",
+        "卡西米尔",
+        "乌萨斯",
+        "伊比利亚",
+        "莱塔尼亚"
+      ],
+      "additionalCovenants": [
+        "精准",
+        "迅捷",
+        "灵巧",
+        "坚守",
+        "助力",
+        "远见",
+        "奇迹",
+        "投资人",
+        "突袭",
+        "不屈",
+        "调和",
+        "协防干员",
+        "独行",
+        "绝技",
+        "聚合",
+        "奥术"
+      ]
+    }
+  }
+}

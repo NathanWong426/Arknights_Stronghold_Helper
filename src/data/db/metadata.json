@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "2.0.0",
+  "prtsDataVersion": "Stream://torappu-data/v079/rel79.0\nChange:128540 on 2026/11/13\nVersionControl:79.4.0",
+  "season": "act3autochess (V3_1)",
+  "seasonCode": "act3autochess",
+  "versionCode": "V3_1",
+  "syncedAt": "2026-11-24T10:59:38.211791+00:00",
+  "counts": {
+    "covenants": 26,
+    "characters": 468,
+    "operators": 143,
+    "regularOperators": 143,
+    "selfSelectedOperators": 0,
+    "equipment": 70,
+    "enemies": 318,
+    "bossEnemies": 16,
+    "specialEnemies": 93,
+    "bounties": 122,
+    "statusEffects": 22,
+    "maps": 10
+  },
+  "sources": [
+    {
+      "url": "https://torappu.prts.wiki/gamedata/latest/excel/activity_table.json",
+      "lastModified": "Mon, 16 Nov 2026 08:03:49 GMT",
+      "etag": "\"6afab8e5.2057a7df-847aad\"",
+      "sha256": "01c55be2b78300f6806c88eae7d87f4920339167cc338b6a740bd6707af47061"
+    },
+    {
+      "url": "https://torappu.prts.wiki/gamedata/latest/excel/character_table.json",
+      "lastModified": "Mon, 16 Nov 2026 08:03:00 GMT",
+      "etag": "\"6afab8b4.2aaeaaba-7db4b8\"",
+      "sha256": "0349615d87b40bc6c2e995b18ace08f15fd3446e8279af45f64001570bf54537"
+    },
+    {
+      "url": "https://torappu.prts.wiki/gamedata/latest/excel/range_table.json",
+      "lastModified": "Mon, 16 Nov 2026 08:03:53 GMT",
+      "etag": "\"6afab8e9.1dc829b8-49d5\"",
+      "sha256": "d4f11b1e396a20aac4d6ec8ba62fde0e6d39d7dc80caf2cca0a4b3e0c4ba7b20"
+    },
+    {
+      "url": "https://torappu.prts.wiki/gamedata/latest/excel/enemy_handbook_table.json",
+      "lastModified": "Mon, 16 Nov 2026 08:03:34 GMT",
+      "etag": "\"6afab8d6.39aa487a-15d662\"",
+      "sha256": "60b5b779dc2a27bc8edf6f8796d2dd0a60126355a73d5c48b1a03204cc78a226"
+    },
+    {
+      "url": "https://torappu.prts.wiki/gamedata/latest/levels/enemydata/enemy_database.json",
+      "lastModified": "Mon, 16 Nov 2026 08:03:39 GMT",
+      "etag": "\"6afab8db.2a781012-692219\"",
+      "sha256": "d499651643c8cec5444dad5908a2fc3c7fc7718d22d8ab321d087f0fea1f9df5"
+    },
+    {
+      "url": "https://torappu.prts.wiki/gamedata/latest/excel/gamedata_const.json",
+      "lastModified": "Mon, 16 Nov 2026 08:03:51 GMT",
+      "etag": "\"6afab8e7.20950349-b12f\"",
+      "sha256": "7de03d62a909710ded640967f64bccfa73d02166ad76b7ed6b66fe8ee8388868"
+    }
+  ]
+}

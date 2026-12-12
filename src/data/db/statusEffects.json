@@ -1,0 +1,965 @@
+{
+  "statusEffects": [
+    {
+      "id": "stun",
+      "termKey": "ba.stun",
+      "name": "晕眩",
+      "officialTermName": "晕眩",
+      "aliases": [
+        "眩晕"
+      ],
+      "category": "hard_control",
+      "categoryLabel": "强控异常",
+      "description": "无法移动、阻挡、攻击及使用技能",
+      "affectedByResist": true,
+      "affectedByExpeller": true,
+      "immunityField": "stun",
+      "immuneEnemyCount": 32,
+      "immuneBossCount": 14,
+      "synergyCovenants": [
+        {
+          "covenantName": "叙拉古",
+          "tierLabel": "6 叙拉古",
+          "reason": "攻击有 30% 概率随机附加异常状态，多种异常同时存在时每秒造成真实伤害"
+        },
+        {
+          "covenantName": "维多利亚",
+          "tierLabel": "6 维多利亚",
+          "reason": "多装备位可触发额外攻击力倍率，携带突袭手雷/驱逐者套装收益极高"
+        }
+      ],
+      "synergyEquipment": [
+        {
+          "equipmentName": "驱逐者警棍",
+          "role": "增伤",
+          "reason": "对受晕眩、冻结、恐惧等异常影响的敌人伤害 +30%"
+        },
+        {
+          "equipmentName": "驱逐者瓦斯",
+          "role": "延长",
+          "reason": "攻击范围内敌人受晕眩、冻结、恐惧等异常时间 +100%"
+        },
+        {
+          "equipmentName": "驱逐者防暴装备",
+          "role": "合成进阶",
+          "reason": "警棍+瓦斯合成：异常持续 +100% 且伤害 +30%，技能期 50% 概率传染异常"
+        },
+        {
+          "equipmentName": "突袭手雷",
+          "role": "施加",
+          "reason": "每次部署后 10 秒（精锐 15 秒）内攻击使目标晕眩 2 秒"
+        },
+        {
+          "equipmentName": "不退者之盾",
+          "role": "反制免疫",
+          "reason": "携带者免疫晕眩、冻结等特殊状态"
+        },
+        {
+          "equipmentName": "不退者卫护系统",
+          "role": "反制免疫",
+          "reason": "免疫晕眩、冻结，且开技能对周围产生 3 秒诱导"
+        }
+      ],
+      "synergyOperators": [
+        {
+          "operatorName": "佩佩",
+          "reason": "周围八格有敌方或干员进入晕眩/沉睡时，为自身及身后一格干员叠加盟约层数"
+        }
+      ]
+    },
+    {
+      "id": "frozen",
+      "termKey": "ba.frozen",
+      "name": "冻结",
+      "officialTermName": "冻结",
+      "aliases": [
+        "冰冻"
+      ],
+      "category": "hard_control",
+      "categoryLabel": "强控异常",
+      "description": "无法移动、攻击及使用技能（通过寒冷触发）；敌方被冻结时，法术抗性-15",
+      "affectedByResist": true,
+      "affectedByExpeller": true,
+      "immunityField": "frozen",
+      "immuneEnemyCount": 36,
+      "immuneBossCount": 14,
+      "synergyCovenants": [
+        {
+          "covenantName": "谢拉格",
+          "tierLabel": "3 / 6 谢拉格",
+          "reason": "对寒冷/冻结敌人造成额外伤害提升；6 谢拉格雪山巨人攻击冻结目标触发高额法术爆发"
+        },
+        {
+          "covenantName": "叙拉古",
+          "tierLabel": "6 叙拉古",
+          "reason": "概率随机附加异常状态，配合冻结快速凑齐 2 种以上异常触发每秒真伤"
+        }
+      ],
+      "synergyEquipment": [
+        {
+          "equipmentName": "谢拉格不融冰",
+          "role": "施加",
+          "reason": "造成伤害有 12% 概率施加 1.5 秒寒冷，连续触发可转为冻结"
+        },
+        {
+          "equipmentName": "驱逐者警棍",
+          "role": "增伤",
+          "reason": "对受冻结等异常影响的敌人伤害 +30%"
+        },
+        {
+          "equipmentName": "驱逐者瓦斯",
+          "role": "延长",
+          "reason": "攻击范围内敌人受冻结等异常时间 +100%"
+        },
+        {
+          "equipmentName": "驱逐者防暴装备",
+          "role": "合成进阶",
+          "reason": "冻结时间翻倍、增伤 30%，技能期间施加异常 50% 概率传染附近敌人"
+        },
+        {
+          "equipmentName": "不退者之盾",
+          "role": "反制免疫",
+          "reason": "携带者免疫晕眩、冻结等特殊状态"
+        },
+        {
+          "equipmentName": "不退者卫护系统",
+          "role": "反制免疫",
+          "reason": "免疫晕眩与冻结，抵御高难环境冰冻干扰"
+        }
+      ],
+      "synergyOperators": [
+        {
+          "operatorName": "初雪",
+          "reason": "攻击范围内每有 1 名敌人进入冻结，使已激活的【谢拉格】层数 +1"
+        },
+        {
+          "operatorName": "圣聆初雪",
+          "reason": "攻击范围内每有 1 名敌人陷入冻结，回复 1 点技力并叠加【谢拉格】层数"
+        },
+        {
+          "operatorName": "角峰",
+          "reason": "对每名敌人首次造成伤害时附加寒冷，是廉价起手冻结触发器"
+        }
+      ]
+    },
+    {
+      "id": "cold",
+      "termKey": "ba.cold",
+      "name": "寒冷",
+      "officialTermName": "寒冷",
+      "aliases": [
+        "低温"
+      ],
+      "category": "hard_control",
+      "categoryLabel": "强控异常",
+      "description": "攻击速度下降30，如果在持续时间内再次受到寒冷效果则会变为冻结",
+      "affectedByResist": true,
+      "affectedByExpeller": true,
+      "immunityField": "",
+      "immuneEnemyCount": 0,
+      "immuneBossCount": 0,
+      "synergyCovenants": [
+        {
+          "covenantName": "谢拉格",
+          "tierLabel": "3 / 6 谢拉格",
+          "reason": "对寒冷和冻结敌人伤害额外提升至 (135+1×层数)%"
+        },
+        {
+          "covenantName": "叙拉古",
+          "tierLabel": "6 叙拉古",
+          "reason": "寒冷作为异常状态可计入 6 叙拉古多异常真伤条件"
+        }
+      ],
+      "synergyEquipment": [
+        {
+          "equipmentName": "谢拉格不融冰",
+          "role": "施加",
+          "reason": "12% 概率施加 1.5 秒寒冷（也可配合变形同构体转为谢拉格成员）"
+        },
+        {
+          "equipmentName": "驱逐者瓦斯",
+          "role": "延长",
+          "reason": "延长异常持续时间，更容易在寒冷窗口期内二次叠加转为冻结"
+        },
+        {
+          "equipmentName": "驱逐者防暴装备",
+          "role": "合成进阶",
+          "reason": "延长持续时间并有概率把施加的寒冷传染给附近敌人"
+        }
+      ],
+      "synergyOperators": [
+        {
+          "operatorName": "角峰",
+          "reason": "首次造成伤害稳定附加 2 秒（精锐 4 秒）寒冷，辅助谢拉格体系触发冻结"
+        }
+      ]
+    },
+    {
+      "id": "fear",
+      "termKey": "ba.fear",
+      "name": "恐惧",
+      "officialTermName": "恐惧",
+      "aliases": [
+        "四散逃跑"
+      ],
+      "category": "hard_control",
+      "categoryLabel": "强控异常",
+      "description": "无法被阻挡并四散逃跑",
+      "affectedByResist": true,
+      "affectedByExpeller": true,
+      "immunityField": "feared",
+      "immuneEnemyCount": 26,
+      "immuneBossCount": 16,
+      "synergyCovenants": [
+        {
+          "covenantName": "叙拉古",
+          "tierLabel": "6 叙拉古",
+          "reason": "随机附加异常状态池与多异常真伤联动，且使驱逐者套件收益最大化"
+        },
+        {
+          "covenantName": "迅捷",
+          "tierLabel": "2 迅捷",
+          "reason": "妮芙所属附加盟约：攻击范围内敌人陷入恐惧可高速叠加【迅捷】层数"
+        }
+      ],
+      "synergyEquipment": [
+        {
+          "equipmentName": "驱逐者警棍",
+          "role": "增伤",
+          "reason": "对处于恐惧状态的敌人造成伤害 +30%"
+        },
+        {
+          "equipmentName": "驱逐者瓦斯",
+          "role": "延长",
+          "reason": "恐惧持续时间提高 100%，大幅拉长敌人折返逃跑时间"
+        },
+        {
+          "equipmentName": "驱逐者防暴装备",
+          "role": "合成进阶",
+          "reason": "恐惧翻倍 + 30% 增伤，技能期有 50% 概率传染恐惧"
+        }
+      ],
+      "synergyOperators": [
+        {
+          "operatorName": "妮芙",
+          "reason": "攻击范围内每有 1 名敌人陷入恐惧，使已激活的【迅捷】层数 +4（精锐 +8）"
+        }
+      ]
+    },
+    {
+      "id": "tremble",
+      "termKey": "ba.tremble",
+      "name": "战栗",
+      "officialTermName": "战栗",
+      "aliases": [
+        "缴械"
+      ],
+      "category": "hard_control",
+      "categoryLabel": "强控异常",
+      "description": "被阻挡后无法进行普通攻击",
+      "affectedByResist": true,
+      "affectedByExpeller": true,
+      "immunityField": "disarmedCombat",
+      "immuneEnemyCount": 12,
+      "immuneBossCount": 7,
+      "synergyCovenants": [
+        {
+          "covenantName": "维多利亚",
+          "tierLabel": "6 维多利亚",
+          "reason": "战栗维式重锤属于维多利亚转职装备，重装/近卫佩戴兼顾控制与高额攻击倍率"
+        },
+        {
+          "covenantName": "叙拉古",
+          "tierLabel": "6 叙拉古",
+          "reason": "可作为异常状态参与驱逐者增伤与多异常每秒真伤结算"
+        }
+      ],
+      "synergyEquipment": [
+        {
+          "equipmentName": "战栗维式重锤",
+          "role": "施加",
+          "reason": "攻击力 +20%（精锐 +35%）；地面干员攻击有 10% 概率使目标战栗 2 秒"
+        },
+        {
+          "equipmentName": "驱逐者警棍",
+          "role": "增伤",
+          "reason": "对受异常影响的敌人伤害 +30%"
+        },
+        {
+          "equipmentName": "驱逐者防暴装备",
+          "role": "合成进阶",
+          "reason": "延长战栗时间 + 增伤，并在技能期扩散异常"
+        }
+      ],
+      "synergyOperators": []
+    },
+    {
+      "id": "palsy",
+      "termKey": "ba.palsy",
+      "name": "麻痹",
+      "officialTermName": "麻痹",
+      "aliases": [
+        "打断普攻"
+      ],
+      "category": "hard_control",
+      "categoryLabel": "强控异常",
+      "description": "每层麻痹可以使敌人在普通攻击时打断本次攻击，上限3层；麻痹未被消耗时持续时间无限，拥有抵抗的单位每5秒流失1层",
+      "affectedByResist": true,
+      "affectedByExpeller": true,
+      "immunityField": "",
+      "immuneEnemyCount": 0,
+      "immuneBossCount": 0,
+      "synergyCovenants": [
+        {
+          "covenantName": "维多利亚",
+          "tierLabel": "6 维多利亚",
+          "reason": "电流维式重锤属于维多利亚转职装备，可稳定提供穿甲与叠层倍率"
+        },
+        {
+          "covenantName": "炎",
+          "tierLabel": "6 炎",
+          "reason": "随机触发神经损伤爆发时会直接为目标叠加 3 层麻痹"
+        }
+      ],
+      "synergyEquipment": [
+        {
+          "equipmentName": "电流维式重锤",
+          "role": "施加+穿甲",
+          "reason": "攻击有 5% 概率施加 1 层麻痹，且攻击麻痹敌人时无视 30% 防御与法抗"
+        },
+        {
+          "equipmentName": "驱逐者警棍",
+          "role": "增伤",
+          "reason": "配合麻痹打断敌方重击，同时享受异常增伤"
+        }
+      ],
+      "synergyOperators": [
+        {
+          "operatorName": "盟约·辅助干员",
+          "reason": "策略「优等生」可造成神经损伤，爆发后自动赋予敌人 3 层麻痹"
+        }
+      ]
+    },
+    {
+      "id": "sleep",
+      "termKey": "ba.sleep",
+      "name": "沉睡",
+      "officialTermName": "沉睡",
+      "aliases": [
+        "睡眠"
+      ],
+      "category": "hard_control",
+      "categoryLabel": "强控异常",
+      "description": "无敌且无法行动",
+      "affectedByResist": true,
+      "affectedByExpeller": true,
+      "immunityField": "sleep",
+      "immuneEnemyCount": 32,
+      "immuneBossCount": 15,
+      "synergyCovenants": [
+        {
+          "covenantName": "叙拉古",
+          "tierLabel": "6 叙拉古",
+          "reason": "概率附加异常与多异常真伤，配合沉睡拖延波次节奏"
+        }
+      ],
+      "synergyEquipment": [
+        {
+          "equipmentName": "驱逐者瓦斯",
+          "role": "延长",
+          "reason": "延长异常持续时间，为高费核心技力回转争取双倍窗口"
+        },
+        {
+          "equipmentName": "驱逐者防暴装备",
+          "role": "合成进阶",
+          "reason": "技能期施加异常概率传染，扩大控场范围"
+        }
+      ],
+      "synergyOperators": [
+        {
+          "operatorName": "佩佩",
+          "reason": "周围八格有敌方或干员进入沉睡或晕眩时，为自身及身后干员叠加盟约层数"
+        }
+      ]
+    },
+    {
+      "id": "attract",
+      "termKey": "ba.attract",
+      "name": "诱导",
+      "officialTermName": "诱导",
+      "aliases": [
+        "拉拽吸引"
+      ],
+      "category": "hard_control",
+      "categoryLabel": "强控异常",
+      "description": "无法被阻挡并向目标位置移动",
+      "affectedByResist": true,
+      "affectedByExpeller": true,
+      "immunityField": "",
+      "immuneEnemyCount": 0,
+      "immuneBossCount": 0,
+      "synergyCovenants": [
+        {
+          "covenantName": "坚守",
+          "tierLabel": "3 坚守",
+          "reason": "重装干员佩戴不退者卫护系统开启技能触发诱导，聚怪后同步触发 40% 脆弱反伤"
+        }
+      ],
+      "synergyEquipment": [
+        {
+          "equipmentName": "不退者卫护系统",
+          "role": "施加",
+          "reason": "开启技能时对自身周围范围内敌人产生一次诱导，持续 3 秒"
+        },
+        {
+          "equipmentName": "驱逐者防暴装备",
+          "role": "延长+增伤",
+          "reason": "异常持续时间翻倍且提高集火伤害"
+        }
+      ],
+      "synergyOperators": []
+    },
+    {
+      "id": "levitate",
+      "termKey": "ba.levitate",
+      "name": "浮空",
+      "officialTermName": "浮空",
+      "aliases": [
+        "滞空"
+      ],
+      "category": "hard_control",
+      "categoryLabel": "强控异常",
+      "description": "变为空中单位，无法移动、攻击及使用技能；对重量大于3的单位持续时间减半",
+      "affectedByResist": true,
+      "affectedByExpeller": true,
+      "immunityField": "levitate",
+      "immuneEnemyCount": 28,
+      "immuneBossCount": 14,
+      "synergyCovenants": [
+        {
+          "covenantName": "精准",
+          "tierLabel": "3 精准",
+          "reason": "敌人浮空变为空中单位后，全部远程干员享受 3 精准的 30% 双抗无视集火击落"
+        },
+        {
+          "covenantName": "叙拉古",
+          "tierLabel": "6 叙拉古",
+          "reason": "可作为异常状态配合其他控场触发持续真伤"
+        }
+      ],
+      "synergyEquipment": [
+        {
+          "equipmentName": "驱逐者警棍",
+          "role": "增伤",
+          "reason": "对处于异常状态的浮空目标提升 30% 伤害"
+        },
+        {
+          "equipmentName": "驱逐者瓦斯",
+          "role": "延长",
+          "reason": "延长浮空滞空控制时间"
+        }
+      ],
+      "synergyOperators": []
+    },
+    {
+      "id": "root",
+      "termKey": "ba.root",
+      "name": "束缚",
+      "officialTermName": "束缚",
+      "aliases": [
+        "定身"
+      ],
+      "category": "movement",
+      "categoryLabel": "行动限制",
+      "description": "无法移动",
+      "affectedByResist": false,
+      "affectedByExpeller": false,
+      "immunityField": "",
+      "immuneEnemyCount": 0,
+      "immuneBossCount": 0,
+      "synergyCovenants": [
+        {
+          "covenantName": "萨尔贡",
+          "tierLabel": "6 萨尔贡",
+          "reason": "每次开启技能造出流沙地面，每 5 秒对流沙上敌人造成法术伤害并束缚 1 秒"
+        }
+      ],
+      "synergyEquipment": [
+        {
+          "equipmentName": "萨尔贡浓茶",
+          "role": "转职赋能",
+          "reason": "搭配变形同构体可将强力控制/输出干员转为萨尔贡成员，触发流沙束缚"
+        }
+      ],
+      "synergyOperators": []
+    },
+    {
+      "id": "slowdown",
+      "termKey": "ba.slowdown",
+      "name": "迟钝",
+      "officialTermName": "迟钝",
+      "aliases": [
+        "双速降低"
+      ],
+      "category": "movement",
+      "categoryLabel": "行动限制",
+      "description": "移动速度、攻击速度、部分技能施放速度和冷却速度、部分异常状态的恢复速度降低相应比例（同名效果取最高）",
+      "affectedByResist": false,
+      "affectedByExpeller": false,
+      "immunityField": "",
+      "immuneEnemyCount": 0,
+      "immuneBossCount": 0,
+      "synergyCovenants": [
+        {
+          "covenantName": "萨尔贡",
+          "tierLabel": "6 萨尔贡",
+          "reason": "流沙地面降低敌人移动与攻击速度，技能期间迟钝效果翻倍并附带每秒法伤；同时降低异常状态恢复速度"
+        }
+      ],
+      "synergyEquipment": [
+        {
+          "equipmentName": "萨尔贡浓茶",
+          "role": "转职赋能",
+          "reason": "搭配变形同构体补充 6 萨尔贡人数以启用流沙迟钝与束缚"
+        }
+      ],
+      "synergyOperators": []
+    },
+    {
+      "id": "sluggish",
+      "termKey": "ba.sluggish",
+      "name": "停顿",
+      "officialTermName": "停顿",
+      "aliases": [
+        "减速"
+      ],
+      "category": "movement",
+      "categoryLabel": "行动限制",
+      "description": "移动速度降低80%",
+      "affectedByResist": false,
+      "affectedByExpeller": false,
+      "immunityField": "",
+      "immuneEnemyCount": 0,
+      "immuneBossCount": 0,
+      "synergyCovenants": [
+        {
+          "covenantName": "伊比利亚",
+          "tierLabel": "6 伊比利亚",
+          "reason": "造成伤害时附带双倍持续法术伤害，并直接降低目标移动速度"
+        },
+        {
+          "covenantName": "萨尔贡",
+          "tierLabel": "6 萨尔贡",
+          "reason": "与流沙迟钝、束缚叠加以最大化延长敌人走完防线所需时间"
+        }
+      ],
+      "synergyEquipment": [
+        {
+          "equipmentName": "伊比利亚骨刺刀",
+          "role": "转职赋能",
+          "reason": "搭配变形同构体凑齐 6 伊比利亚以激活群体减速与持续法伤"
+        }
+      ],
+      "synergyOperators": []
+    },
+    {
+      "id": "groundbind",
+      "termKey": "ba.groundbind",
+      "name": "缚地",
+      "officialTermName": "缚地",
+      "aliases": [
+        "击落近地悬浮"
+      ],
+      "category": "movement",
+      "categoryLabel": "行动限制",
+      "description": "目标变为地面单位，无法移动；使部分近地悬浮敌人掉落；对重量大于3的单位持续时间减半",
+      "affectedByResist": false,
+      "affectedByExpeller": false,
+      "immunityField": "",
+      "immuneEnemyCount": 0,
+      "immuneBossCount": 0,
+      "synergyCovenants": [
+        {
+          "covenantName": "坚守",
+          "tierLabel": "3 坚守",
+          "reason": "缚地将近地悬浮敌人拽回地面后可被近战重装正常阻挡，并触发坚守反伤与脆弱"
+        }
+      ],
+      "synergyEquipment": [],
+      "synergyOperators": []
+    },
+    {
+      "id": "weightless",
+      "termKey": "ba.weightless",
+      "name": "失重",
+      "officialTermName": "失重",
+      "aliases": [
+        "减重"
+      ],
+      "category": "movement",
+      "categoryLabel": "行动限制",
+      "description": "重量下降一个等级（同名效果不可叠加）",
+      "affectedByResist": false,
+      "affectedByExpeller": false,
+      "immunityField": "",
+      "immuneEnemyCount": 0,
+      "immuneBossCount": 0,
+      "synergyCovenants": [
+        {
+          "covenantName": "阿戈尔",
+          "tierLabel": "3 / 6 阿戈尔",
+          "reason": "歌蕾蒂娅等特种干员拉拽配合失重降低敌方重量等级，大幅强化位移与聚怪效率"
+        }
+      ],
+      "synergyEquipment": [],
+      "synergyOperators": []
+    },
+    {
+      "id": "fragile",
+      "termKey": "ba.fragile",
+      "name": "脆弱",
+      "officialTermName": "脆弱",
+      "aliases": [
+        "全伤害加深"
+      ],
+      "category": "debuff_counter",
+      "categoryLabel": "减益与反制",
+      "description": "受到的物理、法术、真实伤害提升相应比例（同名效果取最高）",
+      "affectedByResist": false,
+      "affectedByExpeller": false,
+      "immunityField": "",
+      "immuneEnemyCount": 0,
+      "immuneBossCount": 0,
+      "synergyCovenants": [
+        {
+          "covenantName": "坚守",
+          "tierLabel": "3 坚守",
+          "reason": "坚守干员受到伤害时，对伤害来源施加持续 5 秒的 40% 脆弱效果（全队物理/法术/真伤均可享增伤）"
+        }
+      ],
+      "synergyEquipment": [
+        {
+          "equipmentName": "坚守盾牌",
+          "role": "转职赋能",
+          "reason": "搭配变形同构体可让前排获得【坚守】身份，更容易凑出 3 坚守全场挂脆弱"
+        }
+      ],
+      "synergyOperators": []
+    },
+    {
+      "id": "weaken",
+      "termKey": "ba.weaken",
+      "name": "虚弱",
+      "officialTermName": "虚弱",
+      "aliases": [
+        "降攻"
+      ],
+      "category": "debuff_counter",
+      "categoryLabel": "减益与反制",
+      "description": "使目标攻击力降低相应比例（同名效果取最高）",
+      "affectedByResist": false,
+      "affectedByExpeller": false,
+      "immunityField": "",
+      "immuneEnemyCount": 0,
+      "immuneBossCount": 0,
+      "synergyCovenants": [
+        {
+          "covenantName": "炎",
+          "tierLabel": "6 炎",
+          "reason": "随机元素损伤可能触发凋亡损伤爆发，令敌方附带 50% 虚弱大幅削弱 Boss 输出"
+        },
+        {
+          "covenantName": "坚守",
+          "tierLabel": "3 坚守",
+          "reason": "配合伤害分摊与虚弱降攻极大幅度提高高难生存容错"
+        }
+      ],
+      "synergyEquipment": [
+        {
+          "equipmentName": "瓶装烈性反应",
+          "role": "爆发增伤",
+          "reason": "对处于元素爆发（含凋亡虚弱期间）的敌人额外造成 30%/50% 伤害"
+        }
+      ],
+      "synergyOperators": [
+        {
+          "operatorName": "盟约·辅助干员",
+          "reason": "策略「优等生」可施加凋亡损伤，爆发直接触发 50% 虚弱"
+        }
+      ]
+    },
+    {
+      "id": "invisible",
+      "termKey": "ba.invisible",
+      "name": "隐匿 / 反隐",
+      "officialTermName": "隐匿",
+      "aliases": [
+        "隐身",
+        "反隐匿"
+      ],
+      "category": "debuff_counter",
+      "categoryLabel": "减益与反制",
+      "description": "不阻挡时不成为敌方攻击的目标",
+      "affectedByResist": false,
+      "affectedByExpeller": false,
+      "immunityField": "",
+      "immuneEnemyCount": 0,
+      "immuneBossCount": 0,
+      "synergyCovenants": [
+        {
+          "covenantName": "奥术",
+          "tierLabel": "3 奥术",
+          "reason": "【奥术】干员攻击范围内的敌人隐匿效果直接失效，是卫戍最稳定的全队反隐手段"
+        }
+      ],
+      "synergyEquipment": [
+        {
+          "equipmentName": "奥术法阵",
+          "role": "转职赋能",
+          "reason": "搭配变形同构体凑齐 3 奥术，彻底解决高难隐匿怪漏怪问题"
+        },
+        {
+          "equipmentName": "伪装服",
+          "role": "我方获益",
+          "reason": "使携带的脆弱高台干员首次受击后获得 15 秒（精锐 25 秒）隐匿保命"
+        }
+      ],
+      "synergyOperators": []
+    },
+    {
+      "id": "silence",
+      "termKey": "ba.silence",
+      "name": "沉默",
+      "officialTermName": "沉默",
+      "aliases": [
+        "封锁特殊能力"
+      ],
+      "category": "debuff_counter",
+      "categoryLabel": "减益与反制",
+      "description": "使目标的特殊能力（如被动天赋、亡语自爆、异常光环等）暂时失效（对免疫沉默的敌人无效）。",
+      "affectedByResist": false,
+      "affectedByExpeller": false,
+      "immunityField": "silence",
+      "immuneEnemyCount": 80,
+      "immuneBossCount": 9,
+      "synergyCovenants": [
+        {
+          "covenantName": "精准",
+          "tierLabel": "3 精准",
+          "reason": "拉普兰德等沉默干员配合远程破甲体系在安全距离先手封锁自爆/棘手怪机制"
+        }
+      ],
+      "synergyEquipment": [],
+      "synergyOperators": []
+    },
+    {
+      "id": "burning",
+      "termKey": "ba.dt.burning2",
+      "name": "灼燃损伤（元素爆发）",
+      "officialTermName": "灼燃损伤·我方",
+      "aliases": [
+        "灼燃",
+        "减法抗"
+      ],
+      "category": "elemental",
+      "categoryLabel": "元素损伤爆发",
+      "description": "累计满时爆发（普通、精英敌人1000点、领袖2000点累计值），敌人立即受到7000点元素伤害且期间法术抗性-20。10秒冷却",
+      "affectedByResist": false,
+      "affectedByExpeller": false,
+      "immunityField": "",
+      "immuneEnemyCount": 0,
+      "immuneBossCount": 0,
+      "synergyCovenants": [
+        {
+          "covenantName": "炎",
+          "tierLabel": "6 炎",
+          "reason": "战斗开始时【炎】干员每次攻击造成攻击力 6% 随机元素损伤，并提升全场元素损伤恢复速度"
+        },
+        {
+          "covenantName": "奥术",
+          "tierLabel": "3 奥术",
+          "reason": "灼燃爆发减 20 法抗配合 3 奥术叠加减抗，大幅放大法术输出"
+        }
+      ],
+      "synergyEquipment": [
+        {
+          "equipmentName": "灼燃维式重锤",
+          "role": "施加",
+          "reason": "法术伤害附带 10%（精锐 20%）灼燃损伤"
+        },
+        {
+          "equipmentName": "瓶装烈性反应",
+          "role": "爆发增伤",
+          "reason": "对处于元素爆发状态的敌人额外增加 30%（精锐 50%）伤害"
+        },
+        {
+          "equipmentName": "炎国短刀",
+          "role": "转职赋能",
+          "reason": "搭配变形同构体快速凑齐 6 炎开启全场元素爆发"
+        }
+      ],
+      "synergyOperators": [
+        {
+          "operatorName": "余",
+          "reason": "周围八格敌人触发元素损伤爆发时叠加自身已激活盟约层数"
+        },
+        {
+          "operatorName": "烛煌",
+          "reason": "攻击范围内敌人触发元素损伤爆发时叠加【炎】【维多利亚】层数"
+        },
+        {
+          "operatorName": "盟约·辅助干员",
+          "reason": "策略「优等生」可施加神经、灼燃、凋亡三种元素损伤"
+        }
+      ]
+    },
+    {
+      "id": "neural",
+      "termKey": "ba.dt.neural2",
+      "name": "神经损伤（元素爆发）",
+      "officialTermName": "神经损伤·我方",
+      "aliases": [
+        "神经",
+        "麻痹爆发"
+      ],
+      "category": "elemental",
+      "categoryLabel": "元素损伤爆发",
+      "description": "累计满时爆发（普通、精英敌人1000点、领袖2000点累计值），敌人立即受到6000点元素伤害且获得3层麻痹。10秒冷却",
+      "affectedByResist": false,
+      "affectedByExpeller": false,
+      "immunityField": "",
+      "immuneEnemyCount": 0,
+      "immuneBossCount": 0,
+      "synergyCovenants": [
+        {
+          "covenantName": "炎",
+          "tierLabel": "6 炎",
+          "reason": "随机元素损伤触发神经爆发可瞬间打出 6000 元素伤害并附加 3 层麻痹"
+        }
+      ],
+      "synergyEquipment": [
+        {
+          "equipmentName": "瓶装烈性反应",
+          "role": "爆发增伤",
+          "reason": "元素爆发期间伤害额外 +30%/50%"
+        },
+        {
+          "equipmentName": "电流维式重锤",
+          "role": "联动麻痹",
+          "reason": "神经爆发自带 3 层麻痹，可直接触发电流重锤 30% 无视双抗"
+        }
+      ],
+      "synergyOperators": [
+        {
+          "operatorName": "余",
+          "reason": "周围八格触发元素爆发即可叠层"
+        },
+        {
+          "operatorName": "烛煌",
+          "reason": "攻击范围内触发元素爆发叠加【炎】【维多利亚】层数"
+        },
+        {
+          "operatorName": "盟约·辅助干员",
+          "reason": "可稳定叠加神经损伤触发爆发"
+        }
+      ]
+    },
+    {
+      "id": "apoptosis",
+      "termKey": "ba.dt.apoptosis2",
+      "name": "凋亡损伤（元素爆发）",
+      "officialTermName": "凋亡损伤·我方",
+      "aliases": [
+        "凋亡",
+        "50%虚弱"
+      ],
+      "category": "elemental",
+      "categoryLabel": "元素损伤爆发",
+      "description": "累计满时爆发（普通、精英敌人1000点、领袖2000点累计值），使敌人附加50%虚弱但期间逐渐恢复，每秒受到800点元素伤害。15秒冷却",
+      "affectedByResist": false,
+      "affectedByExpeller": false,
+      "immunityField": "",
+      "immuneEnemyCount": 0,
+      "immuneBossCount": 0,
+      "synergyCovenants": [
+        {
+          "covenantName": "炎",
+          "tierLabel": "6 炎",
+          "reason": "随机元素损伤触发凋亡爆发，15 秒持续高额元素伤 + 50% 虚弱减攻"
+        }
+      ],
+      "synergyEquipment": [
+        {
+          "equipmentName": "瓶装烈性反应",
+          "role": "爆发增伤",
+          "reason": "凋亡爆发窗口长达 15 秒，可长时间吃满 30%/50% 爆发增伤"
+        }
+      ],
+      "synergyOperators": [
+        {
+          "operatorName": "余",
+          "reason": "周围八格敌人触发元素爆发时叠层"
+        },
+        {
+          "operatorName": "烛煌",
+          "reason": "攻击范围内敌人触发元素爆发时叠层"
+        },
+        {
+          "operatorName": "盟约·辅助干员",
+          "reason": "策略「优等生」自带神经/灼燃/凋亡损伤"
+        }
+      ]
+    },
+    {
+      "id": "erosion",
+      "termKey": "ba.dt.erosion2",
+      "name": "侵蚀损伤（元素爆发）",
+      "officialTermName": "侵蚀损伤·我方",
+      "aliases": [
+        "侵蚀",
+        "永久破甲"
+      ],
+      "category": "elemental",
+      "categoryLabel": "元素损伤爆发",
+      "description": "累计满时爆发（普通、精英敌人1000点、领袖2000点累计值），敌人立即受到5000点元素伤害且永久降低120点防御力（可叠加）。8秒冷却",
+      "affectedByResist": false,
+      "affectedByExpeller": false,
+      "immunityField": "",
+      "immuneEnemyCount": 0,
+      "immuneBossCount": 0,
+      "synergyCovenants": [
+        {
+          "covenantName": "炎",
+          "tierLabel": "6 炎",
+          "reason": "随机元素损伤触发侵蚀爆发，可对高甲 Boss 永久叠加削减 120 防御力"
+        },
+        {
+          "covenantName": "阿戈尔",
+          "tierLabel": "3 / 6 阿戈尔",
+          "reason": "克莱门莎根据阿戈尔层数大幅加快全场敌人侵蚀损伤冷却恢复速度"
+        }
+      ],
+      "synergyEquipment": [
+        {
+          "equipmentName": "瓶装烈性反应",
+          "role": "爆发增伤",
+          "reason": "侵蚀爆发瞬间与窗口期享受额外爆发伤害加成"
+        }
+      ],
+      "synergyOperators": [
+        {
+          "operatorName": "克莱门莎",
+          "reason": "【阿戈尔】每叠加 20 层（精锐 10 层），全场敌人侵蚀损伤冷却恢复速度 +1%"
+        },
+        {
+          "operatorName": "余",
+          "reason": "周围八格敌人触发元素损伤爆发时叠层"
+        },
+        {
+          "operatorName": "烛煌",
+          "reason": "攻击范围内敌人触发元素损伤爆发时叠层"
+        }
+      ]
+    }
+  ]
+}
